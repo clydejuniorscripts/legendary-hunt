@@ -4,6 +4,21 @@ Made by **Clyde Junior** (@clydejuniorscripts). Play it free: https://clydejunio
 
 Four trainers. One Legendary. You're the Catcher with Pikachu, alongside three AI teammates: a Houndoom tracker, a Snorlax tank and a Gengar that hits it with status moves. Track it, wear it down to 25%, then catch it before it escapes. Hunts: Lugia in a misty forest, Suicune at the Lake of Rage and Ho-Oh at the Burned Tower.
 
+## Watch the trailer
+
+[![Legendary Hunt trailer (click to watch on YouTube)](docs/media/trailer.jpg)](https://www.youtube.com/watch?v=ZT4s4ECwyEo)
+
+*Click the picture to watch the trailer on YouTube.*
+
+## Screenshots
+
+<p>
+<img src="docs/media/lugia.jpg" width="49%" alt="Lugia firing Aeroblast in the misty forest">
+<img src="docs/media/suicune.jpg" width="49%" alt="Suicune running across the Lake of Rage">
+<img src="docs/media/hooh.jpg" width="49%" alt="Ho-Oh setting the Burned Tower on fire">
+<img src="docs/media/results.jpg" width="49%" alt="Ho-Oh caught: the results screen">
+</p>
+
 These are the full project files so you can run it, pull it apart and make your own version. Free to learn from and build on for non-commercial fan projects. Please credit Clyde Junior (see LICENSE.txt).
 
 ## Run it
