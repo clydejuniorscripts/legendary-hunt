@@ -1,0 +1,3779 @@
+Pokémon Mystery Dungeon sprites and portraits from PMDCollab SpriteCollab
+https://github.com/PMDCollab/SpriteCollab — licensed CC BY-NC 4.0 (see the repository LICENSE.md).
+Original PMD assets © Nintendo / Creatures / GAME FREAK / Spike Chunsoft. Pokémon © Nintendo.
+Credited artists per species (sprite credits for forms are inherited from the species folder):
+
+Bulbasaur (0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Ivysaur (0002)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Venusaur (0003)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, <@!276175146304405514>, G〜
+Charmander (0004)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emboarger, baronessfaron
+Charmeleon (0005)
+  Sprite: CHUNSOFT, <@!199989579682414592>, bwappi, Grimlin
+  Portrait: CHUNSOFT, 0palite
+Charizard (0006)
+  Sprite: CHUNSOFT, Emboarger
+  Portrait: CHUNSOFT, 0palite
+Charizard-Gmax (0006/0003)
+  Sprite: CHUNSOFT, Emboarger
+  Portrait: CHUNSOFT, 0palite
+Charizard-Mega-X (0006/0001)
+  Sprite: CHUNSOFT, Emboarger
+  Portrait: CHUNSOFT, 0palite
+Squirtle (0007)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Wartortle (0008)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Blastoise (0009)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin, Top_Kec
+Caterpie (0010)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Frostdrop1, baronessfaron
+Metapod (0011)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emboarger, baronessfaron, Blanky
+Butterfree (0012)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Weedle (0013)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Novie
+Kakuna (0014)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Caitemis
+Beedrill (0015)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Fable
+Pidgey (0016)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, JFain
+Pidgeotto (0017)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Tainted#3886
+Pidgeot (0018)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, FalafelPorpoise
+Rattata (0019)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Frostdrop1
+Rattata-Alola (0019/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Frostdrop1
+Raticate (0020)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, G〜, baronessfaron
+Raticate-Alola (0020/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, G〜, baronessfaron
+Spearow (0021)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Blanky, Cloudy
+Fearow (0022)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Caitemis
+Ekans (0023)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, drawsstuff, Fearless-Quit, TawnySoup
+Arbok (0024)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, drawsstuff, Noo, Emmuffin
+Pikachu (0025)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Pikachu-Cosplay (0025/0007)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Pikachu-Libre (0025/0006)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Raichu (0026)
+  Sprite: CHUNSOFT, Grimlin, Top_Kec
+  Portrait: CHUNSOFT, C_Pariah, 3Monika4, G〜
+Raichu-Alola (0026/0001)
+  Sprite: CHUNSOFT, Grimlin, Top_Kec
+  Portrait: CHUNSOFT, C_Pariah, 3Monika4, G〜
+Sandshrew (0027)
+  Sprite: CHUNSOFT, Emboarger, 3P1C
+  Portrait: CHUNSOFT, Vex, ShyStarryRain
+Sandshrew-Alola (0027/0001)
+  Sprite: CHUNSOFT, Emboarger, 3P1C
+  Portrait: CHUNSOFT, Vex, ShyStarryRain
+Sandslash (0028)
+  Sprite: CHUNSOFT, Emmuffin, XModxGodX
+  Portrait: CHUNSOFT, XModxGodX, Okami
+Sandslash-Alola (0028/0001)
+  Sprite: CHUNSOFT, Emmuffin, XModxGodX
+  Portrait: CHUNSOFT, XModxGodX, Okami
+Nidoran-F (0029)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, Fearless-Quit
+Nidorina (0030)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, TawnySoup
+Nidoqueen (0031)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emboarger, TawnySoup
+Nidoran-M (0032)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Nidorino (0033)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JustAGunk
+Nidoking (0034)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, Emboarger
+Clefairy (0035)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, estelstarlight
+Clefable (0036)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, jackolanternjackalope, Gust
+Vulpix (0037)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Vulpix-Alola (0037/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Ninetales (0038)
+  Sprite: CHUNSOFT, baronessfaron
+  Portrait: CHUNSOFT, baronessfaron
+Ninetales-Alola (0038/0001)
+  Sprite: CHUNSOFT, baronessfaron
+  Portrait: CHUNSOFT, baronessfaron
+Jigglypuff (0039)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, Mojo, Emboarger
+Wigglytuff (0040)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, gromchurch, Emboarger, Gust, Gayschlatt
+Zubat (0041)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, fledermaus
+Golbat (0042)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Oddish (0043)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Felis-Licht, ShyStarryRain
+Gloom (0044)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, chikorene
+Vileplume (0045)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Paras (0046)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, jackolanternjackalope, G〜, bwappi
+Parasect (0047)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Venonat (0048)
+  Sprite: CHUNSOFT, anomalocaris
+  Portrait: CHUNSOFT, Blanky
+Venomoth (0049)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, skygummi, Mooncaller
+Diglett (0050)
+  Sprite: CHUNSOFT, Audino
+  Portrait: CHUNSOFT, Gust, FlowerSnek
+Diglett-Alola (0050/0001)
+  Sprite: CHUNSOFT, Audino
+  Portrait: CHUNSOFT, Gust, FlowerSnek
+Dugtrio (0051)
+  Sprite: CHUNSOFT, Audino
+  Portrait: CHUNSOFT, Gust
+Dugtrio-Alola (0051/0001)
+  Sprite: CHUNSOFT, Audino
+  Portrait: CHUNSOFT, Gust
+Meowth (0052)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, PhillipsYoung
+Meowth-Alola (0052/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, PhillipsYoung
+Meowth-Galar (0052/0002)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, PhillipsYoung
+Persian (0053)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron, Emmuffin
+Persian-Alola (0053/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron, Emmuffin
+Psyduck (0054)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Felis-Licht, Morei
+Golduck (0055)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, Caitemis
+Mankey (0056)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Primeape (0057)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Growlithe (0058)
+  Sprite: CHUNSOFT, Emmuffin, JustAGunk
+  Portrait: CHUNSOFT, Deltex12, LT
+Growlithe-Hisui (0058/0001)
+  Sprite: CHUNSOFT, Emmuffin, JustAGunk
+  Portrait: CHUNSOFT, Deltex12, LT
+Arcanine (0059)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Arcanine-Hisui (0059/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Poliwag (0060)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Axcel
+Poliwhirl (0061)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Poliwrath (0062)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu, JustAGunk
+Abra (0063)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, JFain, cosmosully
+Kadabra (0064)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, 0palite, baronessfaron
+Alakazam (0065)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Gust
+Alakazam-Mega (0065/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Gust
+Machop (0066)
+  Sprite: CHUNSOFT, Emboarger
+  Portrait: CHUNSOFT, Felis-Licht, Morei
+Machoke (0067)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Machamp (0068)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Bellsprout (0069)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, <@!436940337865293834>, baronessfaron
+Weepinbell (0070)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, G〜
+Victreebel (0071)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Tentacool (0072)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Caitemis, brookriver
+Tentacruel (0073)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Geodude (0074)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JustAGunk
+Geodude-Alola (0074/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JustAGunk
+Graveler (0075)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, Tainted#3886
+Graveler-Alola (0075/0001)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, Tainted#3886
+Golem (0076)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, baronessfaron
+Golem-Alola (0076/0001)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, baronessfaron
+Ponyta (0077)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, deltaflare, baronessfaron
+Ponyta-Galar (0077/0001)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, deltaflare, baronessfaron
+Rapidash (0078)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, deltaflare, baronessfaron
+Rapidash-Galar (0078/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, deltaflare, baronessfaron
+Slowpoke (0079)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, <@!136619914512433152>, Morei
+Slowpoke-Galar (0079/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, <@!136619914512433152>, Morei
+Slowbro (0080)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Caitemis
+Slowbro-Galar (0080/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Caitemis
+Slowbro-Mega (0080/0002)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Caitemis
+Magnemite (0081)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Fearless-Quit, Emboarger
+Magneton (0082)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, SirViolet
+Farfetch’d (0083)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Noo
+Farfetch’d-Galar (0083/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Noo
+Doduo (0084)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Ray2064
+Dodrio (0085)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Top_Kec
+Seel (0086)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Dewgong (0087)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Blanca
+Grimer (0088)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Grimer-Alola (0088/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Muk (0089)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Muk-Alola (0089/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Shellder (0090)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Cloyster (0091)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Gastly (0092)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Haunter (0093)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, PhillipsYoung
+Gengar (0094)
+  Sprite: CHUNSOFT, Emboarger
+  Portrait: CHUNSOFT
+Gengar-Mega (0094/0001)
+  Sprite: CHUNSOFT, Emboarger
+  Portrait: CHUNSOFT
+Onix (0095)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Drowzee (0096)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Caitemis, drawsstuff, G〜
+Hypno (0097)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Caitemis
+Krabby (0098)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, <@!967585139485999154>
+Kingler (0099)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Voltorb (0100)
+  Sprite: CHUNSOFT, Emboarger
+  Portrait: CHUNSOFT, JFain
+Voltorb-Hisui (0100/0001)
+  Sprite: CHUNSOFT, Emboarger
+  Portrait: CHUNSOFT, JFain
+Electrode (0101)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, PhillipsYoung, G〜
+Electrode-Hisui (0101/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, PhillipsYoung, G〜
+Exeggcute (0102)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Exeggutor (0103)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, bwappi
+Exeggutor-Alola (0103/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, bwappi
+Cubone (0104)
+  Sprite: CHUNSOFT, Emmuffin, Sceptile
+  Portrait: CHUNSOFT, Felis-Licht, Morei, Emmuffin
+Marowak (0105)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, Emmuffin
+Marowak-Alola (0105/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, Emmuffin
+Hitmonlee (0106)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Tainted#3886, G〜
+Hitmonchan (0107)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Lickitung (0108)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Shitpost_Sunkern
+Koffing (0109)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Caitemis
+Weezing (0110)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Weezing-Galar (0110/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Rhyhorn (0111)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, chikorene
+Rhydon (0112)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, PhillipsYoung
+Chansey (0113)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Mojo
+Tangela (0114)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, Morei
+Kangaskhan (0115)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Top_Kec
+Kangaskhan-Mega (0115/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Top_Kec
+Horsea (0116)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, frostibirb, Blanky
+Seadra (0117)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Goldeen (0118)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Seaking (0119)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Staryu (0120)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JustAGunk
+Starmie (0121)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Mr. Mime (0122)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Mr. Mime-Galar (0122/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Scyther (0123)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Noo, G〜
+Jynx (0124)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Electabuzz (0125)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Coksi
+Magmar (0126)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Caitemis
+Pinsir (0127)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Tauros (0128)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Tauros-Paldea-Aqua (0128/0003)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Tauros-Paldea-Blaze (0128/0002)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Tauros-Paldea-Combat (0128/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Magikarp (0129)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JemDragons
+Gyarados (0130)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, G〜, baronessfaron
+Lapras (0131)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, C_Pariah, silverfox88
+Ditto (0132)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, <@!787048769883602956>
+Eevee (0133)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Vaporeon (0134)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Jolteon (0135)
+  Sprite: CHUNSOFT, dmDash
+  Portrait: CHUNSOFT, "motherhenna(Helen)", Morei, Vynnyal, baronessfaron, ShyStarryRain
+Flareon (0136)
+  Sprite: CHUNSOFT, Ginnie, JFain
+  Portrait: CHUNSOFT, LegendaryPhoenix, baronessfaron, Vynnyal, ShyStarryRain
+Porygon (0137)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Mojo, Emmuffin
+Omanyte (0138)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Frostdrop1
+Omastar (0139)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Kabuto (0140)
+  Sprite: CHUNSOFT, anomalocaris
+  Portrait: CHUNSOFT, Frostdrop1, G〜
+Kabutops (0141)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, G〜
+Aerodactyl (0142)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Caitemis
+Aerodactyl-Mega (0142/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Caitemis
+Snorlax (0143)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, NOLASMOR, Emboarger
+Articuno (0144)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Articuno-Galar (0144/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Zapdos (0145)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Zapdos-Galar (0145/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Moltres (0146)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Moltres-Galar (0146/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Dratini (0147)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, frostibirb, Gust
+Dragonair (0148)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Dragonite (0149)
+  Sprite: CHUNSOFT, SethY, Deeshura
+  Portrait: CHUNSOFT, "motherhenna(Helen)", Emboarger, AlexGroeger
+Mewtwo (0150)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, baronessfaron
+Mewtwo-Mega-Y (0150/0002)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, baronessfaron
+Mew (0151)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, Mojo, G〜, baronessfaron
+Chikorita (0152)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Bayleef (0153)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, C_Pariah
+Meganium (0154)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, 0palite
+Cyndaquil (0155)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Quilava (0156)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, C_Pariah
+Typhlosion (0157)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, 0palite
+Typhlosion-Hisui (0157/0001)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, 0palite
+Totodile (0158)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Croconaw (0159)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, C_Pariah
+Feraligatr (0160)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Noo
+Sentret (0161)
+  Sprite: CHUNSOFT, Emmuffin, Neat_Neato
+  Portrait: CHUNSOFT, JFain, Deleca7755, Emmuffin
+Furret (0162)
+  Sprite: CHUNSOFT, Neat_Neato
+  Portrait: CHUNSOFT, RelicCipher
+Hoothoot (0163)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Noctowl (0164)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, G〜, Magu
+Ledyba (0165)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, JFain
+Ledian (0166)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Spinarak (0167)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Ariados (0168)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, G〜
+Crobat (0169)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, <ElGian>, Emmuffin
+Chinchou (0170)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Lanturn (0171)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, <@!571847167489343507>
+Pichu (0172)
+  Sprite: CHUNSOFT, Spikey-Valentine
+  Portrait: CHUNSOFT, C_Pariah
+Pichu-Spiky-eared (0172/0001)
+  Sprite: CHUNSOFT, Spikey-Valentine
+  Portrait: CHUNSOFT, C_Pariah
+Cleffa (0173)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, Deleca7755, baronessfaron
+Igglybuff (0174)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Gust
+Togepi (0175)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, baronessfaron
+Togetic (0176)
+  Sprite: CHUNSOFT, Emmuffin, XModxGodX
+  Portrait: CHUNSOFT, Emmuffin
+Natu (0177)
+  Sprite: CHUNSOFT, Hanbei
+  Portrait: CHUNSOFT, JFain
+Xatu (0178)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, <@!104090628937220096>, G〜, Top_Kec
+Mareep (0179)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, Felis-Licht
+Flaaffy (0180)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, <@!436940337865293834>
+Ampharos (0181)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Soulja
+Bellossom (0182)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, gromchurch
+Marill (0183)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, Fearless-Quit, Jarleypeño
+Azumarill (0184)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin, ShyStarryRain
+Sudowoodo (0185)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, <@!589906152708505648>
+Politoed (0186)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Caitemis
+Hoppip (0187)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Skiploom (0188)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, Morei, Emmuffin
+Jumpluff (0189)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Deleca7755
+Aipom (0190)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, JFain, baronessfaron
+Sunkern (0191)
+  Sprite: CHUNSOFT, Emboarger
+  Portrait: CHUNSOFT, JFain, MeepTheMareep02, Top_Kec
+Sunflora (0192)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Gust
+Yanma (0193)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Wooper (0194)
+  Sprite: CHUNSOFT, Caitemis, Anon, Uni
+  Portrait: CHUNSOFT, Felis-Licht, Emmuffin, ShyStarryRain
+Wooper-Paldea (0194/0002)
+  Sprite: CHUNSOFT, Caitemis, Anon, Uni
+  Portrait: CHUNSOFT, Felis-Licht, Emmuffin, ShyStarryRain
+Quagsire (0195)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Espeon (0196)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, 0palite, baronessfaron
+Umbreon (0197)
+  Sprite: CHUNSOFT, JFain, Emmuffin
+  Portrait: CHUNSOFT, Mojo, Emmuffin
+Murkrow (0198)
+  Sprite: CHUNSOFT, Smalusion, Caitemis
+  Portrait: CHUNSOFT, JFain, baronessfaron, Emmuffin
+Slowking (0199)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Slowking-Galar (0199/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Misdreavus (0200)
+  Sprite: CHUNSOFT, Emboarger
+  Portrait: CHUNSOFT, RoyalRust, Morei
+Unown (0201)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-B (0201/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-C (0201/0002)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-D (0201/0003)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-E (0201/0004)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-Exclamation (0201/0026)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-F (0201/0005)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-G (0201/0006)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-H (0201/0007)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-I (0201/0008)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-J (0201/0009)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-K (0201/0010)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-L (0201/0011)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-M (0201/0012)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-N (0201/0013)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-O (0201/0014)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-P (0201/0015)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-Q (0201/0016)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-Question (0201/0027)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-R (0201/0017)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-S (0201/0018)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-T (0201/0019)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-U (0201/0020)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-V (0201/0021)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-W (0201/0022)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-X (0201/0023)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-Y (0201/0024)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Unown-Z (0201/0025)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Magu
+Wobbuffet (0202)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Tainted#3886, Gust
+Girafarig (0203)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, Bluetails_the_Buizel, Emmuffin, Emboarger, Noo, Deeshura
+Pineco (0204)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Forretress (0205)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Dunsparce (0206)
+  Sprite: CHUNSOFT, G〜, Hanbei
+  Portrait: CHUNSOFT, Blanca, G〜, Caitemis
+Gligar (0207)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, NeroIntruder
+Steelix (0208)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Steelix-Mega (0208/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Snubbull (0209)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, JFain, Gust
+Granbull (0210)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Qwilfish (0211)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, brookriver
+Qwilfish-Hisui (0211/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, brookriver
+Scizor (0212)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emboarger
+Shuckle (0213)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Heracross (0214)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Sneasel (0215)
+  Sprite: CHUNSOFT, JFain, Grimlin
+  Portrait: CHUNSOFT, JFain, Emboarger, Morei, cosmosully
+Sneasel-Hisui (0215/0001)
+  Sprite: CHUNSOFT, JFain, Grimlin
+  Portrait: CHUNSOFT, JFain, Emboarger, Morei, cosmosully
+Teddiursa (0216)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, Gust, PhillipsYoung
+Ursaring (0217)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron, Tainted#3886, PhillipsYoung
+Slugma (0218)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Magcargo (0219)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Swinub (0220)
+  Sprite: CHUNSOFT, Caitemis
+  Portrait: CHUNSOFT, JFain
+Piloswine (0221)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Corsola (0222)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin, Fearless-Quit
+Corsola-Galar (0222/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin, Fearless-Quit
+Remoraid (0223)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, Caitemis
+Octillery (0224)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Top_Kec
+Delibird (0225)
+  Sprite: CHUNSOFT, G〜, FlowerSnek
+  Portrait: CHUNSOFT, C_Pariah
+Mantine (0226)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Skarmory (0227)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Noo
+Skarmory-Mega (0227/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Noo
+Houndour (0228)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, JFain, Gust
+Houndoom (0229)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, PhillipsYoung, <@!967585139485999154>, Morei
+Houndoom-Mega (0229/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, PhillipsYoung, <@!967585139485999154>, Morei
+Kingdra (0230)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Phanpy (0231)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Donphan (0232)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, Emboarger, G〜
+Porygon2 (0233)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Blanca, bwappi
+Stantler (0234)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, G〜
+Smeargle (0235)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, Fearless-Quit
+Tyrogue (0236)
+  Sprite: CHUNSOFT, Caitemis
+  Portrait: CHUNSOFT, JFain, PhillipsYoung
+Hitmontop (0237)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Noo
+Smoochum (0238)
+  Sprite: CHUNSOFT, baronessfaron
+  Portrait: CHUNSOFT, Gust
+Elekid (0239)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Angels-Snack, Morei
+Magby (0240)
+  Sprite: CHUNSOFT, Emboarger
+  Portrait: CHUNSOFT, JFain
+Miltank (0241)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Vex, Emboarger
+Blissey (0242)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Raikou (0243)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, programmedsleepstate
+Entei (0244)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Top_Kec
+Suicune (0245)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Larvitar (0246)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, Emmuffin
+Pupitar (0247)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Tyranitar (0248)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Ichor
+Tyranitar-Mega (0248/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Ichor
+Lugia (0249)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, G〜
+Ho-Oh (0250)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, CamusZekeSirius
+Celebi (0251)
+  Sprite: CHUNSOFT, Smalusion, Emmuffin
+  Portrait: CHUNSOFT, leafia_barrett
+Treecko (0252)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Grovyle (0253)
+  Sprite: CHUNSOFT, Deeshura, JFain
+  Portrait: CHUNSOFT, Davilos, baronessfaron
+Sceptile (0254)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, 0palite, baronessfaron
+Sceptile-Mega (0254/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, 0palite, baronessfaron
+Torchic (0255)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Combusken (0256)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, Blanky
+Blaziken (0257)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Noo
+Mudkip (0258)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Marshtomp (0259)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, C_Pariah
+Swampert (0260)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, Emmuffin
+Poochyena (0261)
+  Sprite: CHUNSOFT, Smalusion
+  Portrait: CHUNSOFT, DasK, Smalusion, Emmuffin
+Mightyena (0262)
+  Sprite: CHUNSOFT, KCN015
+  Portrait: CHUNSOFT, deltaflare, Caitemis, Gust
+Zigzagoon (0263)
+  Sprite: CHUNSOFT, Caitemis, Emmuffin
+  Portrait: CHUNSOFT, DasK, G〜
+Zigzagoon-Galar (0263/0001)
+  Sprite: CHUNSOFT, Caitemis, Emmuffin
+  Portrait: CHUNSOFT, DasK, G〜
+Linoone (0264)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Linoone-Galar (0264/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Wurmple (0265)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Novie
+Silcoon (0266)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, FlowerSnek
+Beautifly (0267)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Caitemis
+Cascoon (0268)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Dustox (0269)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Caitemis
+Lotad (0270)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, smartini, Morei
+Lombre (0271)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron, Gust
+Ludicolo (0272)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Seedot (0273)
+  Sprite: CHUNSOFT, Caitemis
+  Portrait: CHUNSOFT, <@!589906152708505648>
+Nuzleaf (0274)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, Emmuffin
+Shiftry (0275)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emboarger, Tainted#3886, Gust
+Taillow (0276)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Top_Kec
+Swellow (0277)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, Caitemis
+Wingull (0278)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, snarbs
+Pelipper (0279)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron, Caitemis
+Ralts (0280)
+  Sprite: CHUNSOFT, JFain, NeroIntruder
+  Portrait: CHUNSOFT, JFain, baronessfaron
+Kirlia (0281)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, JFain, PhillipsYoung
+Gardevoir (0282)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Ichor, Emmuffin
+Gardevoir-Mega (0282/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Ichor, Emmuffin
+Surskit (0283)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, Fearless-Quit
+Masquerain (0284)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Shroomish (0285)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, drawsstuff
+Breloom (0286)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, JFain, Noo, G〜
+Slakoth (0287)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Caitemis
+Vigoroth (0288)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Slaking (0289)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Caitemis
+Nincada (0290)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Caitemis
+Ninjask (0291)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Shedinja (0292)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Novie
+Whismur (0293)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Blanky
+Loudred (0294)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Gust
+Exploud (0295)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Makuhita (0296)
+  Sprite: CHUNSOFT, anomalocaris
+  Portrait: CHUNSOFT, baronessfaron
+Hariyama (0297)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Azurill (0298)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Fable
+Nosepass (0299)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Skitty (0300)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Delcatty (0301)
+  Sprite: CHUNSOFT, Ginnie
+  Portrait: CHUNSOFT, 0palite, baronessfaron
+Sableye (0302)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, PhillipsYoung
+Sableye-Mega (0302/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, PhillipsYoung
+Mawile (0303)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron, Emmuffin
+Mawile-Mega (0303/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron, Emmuffin
+Aron (0304)
+  Sprite: CHUNSOFT, Emboarger
+  Portrait: CHUNSOFT, <@!589906152708505648>, Morei
+Lairon (0305)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron, Magu
+Aggron (0306)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JemDragons, baronessfaron
+Meditite (0307)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Medicham (0308)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Gust
+Medicham-Mega (0308/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Gust
+Electrike (0309)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, Caitemis, baronessfaron
+Manectric (0310)
+  Sprite: CHUNSOFT, Caitemis
+  Portrait: CHUNSOFT, Gust
+Manectric-Mega (0310/0001)
+  Sprite: CHUNSOFT, Caitemis
+  Portrait: CHUNSOFT, Gust
+Plusle (0311)
+  Sprite: CHUNSOFT, baronessfaron
+  Portrait: CHUNSOFT, C_Pariah
+Minun (0312)
+  Sprite: CHUNSOFT, baronessfaron
+  Portrait: CHUNSOFT, C_Pariah
+Volbeat (0313)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, NOLASMOR
+Illumise (0314)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Roselia (0315)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, JFain, G〜
+Gulpin (0316)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Swalot (0317)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Caitemis
+Carvanha (0318)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Sharpedo (0319)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Sharpedo-Mega (0319/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Wailmer (0320)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Noo, Caitemis
+Wailord (0321)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, FalafelPorpoise
+Numel (0322)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Camerupt (0323)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Camerupt-Mega (0323/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Torkoal (0324)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Gust
+Spoink (0325)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Grumpig (0326)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Spinda (0327)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, Gust
+Trapinch (0328)
+  Sprite: CHUNSOFT, Caitemis, Emmuffin
+  Portrait: CHUNSOFT, JFain, Caitemis
+Vibrava (0329)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Frostdrop1
+Flygon (0330)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, Top_Kec
+Cacnea (0331)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emboarger
+Cacturne (0332)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron, Noo
+Swablu (0333)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, Emmuffin
+Altaria (0334)
+  Sprite: CHUNSOFT, TawnySoup
+  Portrait: CHUNSOFT, gromchurch, NikolaP, TawnySoup
+Altaria-Mega (0334/0001)
+  Sprite: CHUNSOFT, TawnySoup
+  Portrait: CHUNSOFT, gromchurch, NikolaP, TawnySoup
+Zangoose (0335)
+  Sprite: CHUNSOFT, KCN015
+  Portrait: CHUNSOFT, Emmuffin
+Seviper (0336)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, DasK, Tainted#3886, Emmuffin
+Lunatone (0337)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Okami
+Solrock (0338)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Barboach (0339)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, chikorene
+Whiscash (0340)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Noo, Emmuffin, baronessfaron
+Corphish (0341)
+  Sprite: CHUNSOFT, Caitemis
+  Portrait: CHUNSOFT, baronessfaron, Gust
+Crawdaunt (0342)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, 0palite, Top_Kec
+Baltoy (0343)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Gust, Caitemis, lumiscosity, JustAGunk
+Claydol (0344)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Lileep (0345)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Aviivix, NOLASMOR
+Cradily (0346)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, baronessfaron
+Anorith (0347)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Frostdrop1
+Armaldo (0348)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Morei, Noo
+Feebas (0349)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, <@!828520880299966525>
+Milotic (0350)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Castform (0351)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, ShyStarryRain, bwappi
+Castform-Rainy (0351/0002)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, ShyStarryRain, bwappi
+Castform-Snowy (0351/0003)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, ShyStarryRain, bwappi
+Castform-Sunny (0351/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, ShyStarryRain, bwappi
+Kecleon (0352)
+  Sprite: CHUNSOFT, Top_Kec
+  Portrait: CHUNSOFT, G〜
+Shuppet (0353)
+  Sprite: CHUNSOFT, Caitemis
+  Portrait: CHUNSOFT, baronessfaron
+Banette (0354)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Morei, baronessfaron
+Banette-Mega (0354/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Morei, baronessfaron
+Duskull (0355)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, baronessfaron, Emmuffin
+Dusclops (0356)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Tainted#3886, baronessfaron, G〜
+Tropius (0357)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, JFain, Palika, Emmuffin
+Chimecho (0358)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, chime, baronessfaron
+Chimecho-Mega (0358/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, chime, baronessfaron
+Absol (0359)
+  Sprite: CHUNSOFT, Deeshura, Top_Kec
+  Portrait: CHUNSOFT, Emmuffin, baronessfaron
+Absol-Mega (0359/0001)
+  Sprite: CHUNSOFT, Deeshura, Top_Kec
+  Portrait: CHUNSOFT, Emmuffin, baronessfaron
+Wynaut (0360)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Gust, baronessfaron, Emmuffin
+Snorunt (0361)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, Caitemis
+Glalie (0362)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Glalie-Mega (0362/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Spheal (0363)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, Emmuffin
+Sealeo (0364)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Walrein (0365)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Clamperl (0366)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron, Magu
+Huntail (0367)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Gorebyss (0368)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Relicanth (0369)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Luvdisc (0370)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, FlowerSnek
+Bagon (0371)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, C_Pariah
+Shelgon (0372)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Salamence (0373)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, Emmuffin
+Beldum (0374)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, <@!589906152708505648>
+Metang (0375)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, <ElGian>
+Metagross (0376)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Regirock (0377)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, CamusZekeSirius
+Regice (0378)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, CamusZekeSirius
+Registeel (0379)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, CamusZekeSirius
+Latias (0380)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, Sharpen, Emmuffin
+Latias-Mega (0380/0001)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, Sharpen, Emmuffin
+Latios (0381)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Latios-Mega (0381/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Kyogre (0382)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, CamusZekeSirius, Top_Kec
+Kyogre-Primal (0382/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, CamusZekeSirius, Top_Kec
+Groudon (0383)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Mojo, Top_Kec
+Groudon-Primal (0383/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Mojo, Top_Kec
+Rayquaza (0384)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, CamusZekeSirius, Top_Kec
+Rayquaza-Mega (0384/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, CamusZekeSirius, Top_Kec
+Jirachi (0385)
+  Sprite: CHUNSOFT, Grimlin
+  Portrait: CHUNSOFT, Mojo, Emmuffin
+Deoxys (0386)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, <@!523152081805115403>, Noo
+Deoxys-Attack (0386/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, <@!523152081805115403>, Noo
+Deoxys-Defense (0386/0002)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, <@!523152081805115403>, Noo
+Deoxys-Speed (0386/0003)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, <@!523152081805115403>, Noo
+Turtwig (0387)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Grotle (0388)
+  Sprite: CHUNSOFT, Caitemis
+  Portrait: CHUNSOFT, Emboarger
+Torterra (0389)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Chimchar (0390)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Monferno (0391)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron, Emmuffin
+Infernape (0392)
+  Sprite: CHUNSOFT, Caitemis
+  Portrait: CHUNSOFT, Emmuffin
+Piplup (0393)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Prinplup (0394)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emboarger, Emmuffin
+Empoleon (0395)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, 0palite
+Starly (0396)
+  Sprite: CHUNSOFT, Emboarger, JFain
+  Portrait: CHUNSOFT, CamusZekeSirius
+Staravia (0397)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, CamusZekeSirius
+Staraptor (0398)
+  Sprite: CHUNSOFT, Audino
+  Portrait: CHUNSOFT, CamusZekeSirius, ShyStarryRain, G〜
+Bidoof (0399)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, Gust, Emmuffin
+Bibarel (0400)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Kricketot (0401)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Kricketune (0402)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Shinx (0403)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Luxio (0404)
+  Sprite: CHUNSOFT, Caitemis
+  Portrait: CHUNSOFT, C_Pariah
+Luxray (0405)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Soulja
+Budew (0406)
+  Sprite: CHUNSOFT, Uni
+  Portrait: CHUNSOFT, <@!237814999634935808>, Deeshura
+Roserade (0407)
+  Sprite: CHUNSOFT, JFain, G〜
+  Portrait: CHUNSOFT, baronessfaron, G〜
+Cranidos (0408)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Rampardos (0409)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Noo, NikolaP
+Shieldon (0410)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, A_Lettuce
+Bastiodon (0411)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Burmy (0412)
+  Sprite: CHUNSOFT, Caitemis
+  Portrait: CHUNSOFT, snarbs
+Burmy-Sandy (0412/0001)
+  Sprite: CHUNSOFT, Caitemis
+  Portrait: CHUNSOFT, snarbs
+Burmy-Trash (0412/0002)
+  Sprite: CHUNSOFT, Caitemis
+  Portrait: CHUNSOFT, snarbs
+Wormadam (0413)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Wormadam-Sandy (0413/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Wormadam-Trash (0413/0002)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Mothim (0414)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, FlowerSnek
+Combee (0415)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Morei
+Vespiquen (0416)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, baronessfaron
+Pachirisu (0417)
+  Sprite: CHUNSOFT, JFain, baronessfaron
+  Portrait: CHUNSOFT, baronessfaron
+Buizel (0418)
+  Sprite: CHUNSOFT, Reimu\_needs\_$$$
+  Portrait: CHUNSOFT, C_Pariah
+Floatzel (0419)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Caitemis
+Cherubi (0420)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Cherrim (0421)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin, baronessfaron
+Cherrim-Sunshine (0421/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin, baronessfaron
+Shellos (0422)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, chikorene
+Shellos-East (0422/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, chikorene
+Gastrodon (0423)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Gastrodon-East (0423/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Ambipom (0424)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Drifloon (0425)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, Deleca7755, Fearless-Quit
+Drifblim (0426)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, NOLASMOR
+Buneary (0427)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, frostibirb, smbmaster99, Gust
+Lopunny (0428)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Lopunny-Mega (0428/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Mismagius (0429)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Honchkrow (0430)
+  Sprite: CHUNSOFT, Caitemis
+  Portrait: CHUNSOFT, baronessfaron
+Glameow (0431)
+  Sprite: CHUNSOFT, baronessfaron
+  Portrait: CHUNSOFT, JFain, ShyStarryRain
+Purugly (0432)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Chingling (0433)
+  Sprite: CHUNSOFT, anomalocaris
+  Portrait: CHUNSOFT, chime
+Stunky (0434)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, C_Pariah, Jarleypeño
+Skuntank (0435)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, drawsstuff, Gayschlatt, G〜
+Bronzor (0436)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, chime
+Bronzong (0437)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Bonsly (0438)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Caitemis
+Mime Jr. (0439)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, Emitone, G〜
+Happiny (0440)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, Mojo
+Chatot (0441)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, Gust, Gayschlatt
+Spiritomb (0442)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Gible (0443)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, G〜
+Gabite (0444)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, dmDash
+Garchomp (0445)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Top_Kec, G〜
+Munchlax (0446)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Riolu (0447)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Fearless-Quit
+Lucario (0448)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, JFain, Emmuffin, MilesFarber, Deeshura, G〜
+Lucario-Mega (0448/0001)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, JFain, Emmuffin, MilesFarber, Deeshura, G〜
+Hippopotas (0449)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Hippowdon (0450)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Skorupi (0451)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Sunny, Cloudy
+Drapion (0452)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Croagunk (0453)
+  Sprite: CHUNSOFT, Caitemis
+  Portrait: CHUNSOFT, Emboarger, Noo, Gust
+Toxicroak (0454)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Carnivine (0455)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain
+Finneon (0456)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, <@!776403448220483615>, JFain, Morei
+Lumineon (0457)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emboarger
+Mantyke (0458)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Gust
+Snover (0459)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Jarleypeño
+Abomasnow (0460)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, SingingMudkip
+Weavile (0461)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, PhillipsYoung, ShyStarryRain
+Magnezone (0462)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Lickilicky (0463)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Rhyperior (0464)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, G〜
+Tangrowth (0465)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Electivire (0466)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emboarger, JustAGunk
+Magmortar (0467)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT
+Togekiss (0468)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, <@!436940337865293834>
+Yanmega (0469)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Top_Kec
+Leafeon (0470)
+  Sprite: CHUNSOFT, baronessfaron
+  Portrait: CHUNSOFT, baronessfaron
+Glaceon (0471)
+  Sprite: CHUNSOFT, JFain, baronessfaron
+  Portrait: CHUNSOFT, JFain, PhillipsYoung
+Gliscor (0472)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Emmuffin
+Mamoswine (0473)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, G〜
+Porygon-Z (0474)
+  Sprite: CHUNSOFT, Caitemis
+  Portrait: CHUNSOFT, Fable, G〜
+Gallade (0475)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, baronessfaron
+Gallade-Mega (0475/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, baronessfaron
+Probopass (0476)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, G〜
+Dusknoir (0477)
+  Sprite: CHUNSOFT, Caitemis
+  Portrait: CHUNSOFT, Caitemis, G〜
+Froslass (0478)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, JFain, baronessfaron
+Rotom (0479)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Orange
+Rotom-Fan (0479/0004)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Orange
+Rotom-Frost (0479/0003)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Orange
+Rotom-Heat (0479/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Orange
+Rotom-Mow (0479/0005)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Orange
+Rotom-Wash (0479/0002)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, Orange
+Uxie (0480)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Mesprit (0481)
+  Sprite: CHUNSOFT, baronessfaron
+  Portrait: CHUNSOFT, Mojo, baronessfaron
+Azelf (0482)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Dialga (0483)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, CamusZekeSirius, G〜
+Dialga-Origin (0483/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, CamusZekeSirius, G〜
+Palkia (0484)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, CamusZekeSirius, TaylorTrap622, baronessfaron
+Palkia-Origin (0484/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, CamusZekeSirius, TaylorTrap622, baronessfaron
+Heatran (0485)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, G〜
+Regigigas (0486)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, baronessfaron
+Giratina (0487)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, CamusZekeSirius, G〜
+Giratina-Origin (0487/0001)
+  Sprite: CHUNSOFT
+  Portrait: CHUNSOFT, CamusZekeSirius, G〜
+Cresselia (0488)
+  Sprite: CHUNSOFT, baronessfaron
+  Portrait: CHUNSOFT, baronessfaron, Emmuffin
+Phione (0489)
+  Sprite: CHUNSOFT, Emmuffin
+  Portrait: CHUNSOFT, Emmuffin
+Manaphy (0490)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, Emmuffin
+Darkrai (0491)
+  Sprite: CHUNSOFT, baronessfaron
+  Portrait: CHUNSOFT, Wyvernagon, baronessfaron
+Darkrai-Mega (0491/0002)
+  Sprite: CHUNSOFT, baronessfaron
+  Portrait: CHUNSOFT, Wyvernagon, baronessfaron
+Shaymin (0492)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, Mojo
+Shaymin-Sky (0492/0001)
+  Sprite: CHUNSOFT, JFain
+  Portrait: CHUNSOFT, Mojo
+Arceus (0493)
+  Sprite: JFain, baronessfaron, Emboarger
+  Portrait: baronessfaron
+Arceus-Bug (0493/0001)
+  Sprite: JFain, baronessfaron, Emboarger
+  Portrait: baronessfaron
+Arceus-Dark (0493/0002)
+  Sprite: JFain, baronessfaron, Emboarger
+  Portrait: baronessfaron
+Arceus-Dragon (0493/0003)
+  Sprite: JFain, baronessfaron, Emboarger
+  Portrait: baronessfaron
+Arceus-Electric (0493/0004)
+  Sprite: JFain, baronessfaron, Emboarger
+  Portrait: baronessfaron
+Arceus-Fairy (0493/0017)
+  Sprite: JFain, baronessfaron, Emboarger
+  Portrait: baronessfaron
+Arceus-Fighting (0493/0005)
+  Sprite: JFain, baronessfaron, Emboarger
+  Portrait: baronessfaron
+Arceus-Fire (0493/0006)
+  Sprite: JFain, baronessfaron, Emboarger
+  Portrait: baronessfaron
+Arceus-Flying (0493/0007)
+  Sprite: JFain, baronessfaron, Emboarger
+  Portrait: baronessfaron
+Arceus-Ghost (0493/0008)
+  Sprite: JFain, baronessfaron, Emboarger
+  Portrait: baronessfaron
+Arceus-Grass (0493/0009)
+  Sprite: JFain, baronessfaron, Emboarger
+  Portrait: baronessfaron
+Arceus-Ground (0493/0010)
+  Sprite: JFain, baronessfaron, Emboarger
+  Portrait: baronessfaron
+Arceus-Ice (0493/0011)
+  Sprite: JFain, baronessfaron, Emboarger
+  Portrait: baronessfaron
+Arceus-Poison (0493/0012)
+  Sprite: JFain, baronessfaron, Emboarger
+  Portrait: baronessfaron
+Arceus-Psychic (0493/0013)
+  Sprite: JFain, baronessfaron, Emboarger
+  Portrait: baronessfaron
+Arceus-Rock (0493/0014)
+  Sprite: JFain, baronessfaron, Emboarger
+  Portrait: baronessfaron
+Arceus-Steel (0493/0015)
+  Sprite: JFain, baronessfaron, Emboarger
+  Portrait: baronessfaron
+Arceus-Water (0493/0016)
+  Sprite: JFain, baronessfaron, Emboarger
+  Portrait: baronessfaron
+Victini (0494)
+  Sprite: baronessfaron
+  Portrait: mucrush, MonochromeKirby, baronessfaron
+Snivy (0495)
+  Sprite: NeroIntruder, G〜
+  Portrait: Emmuffin
+Servine (0496)
+  Sprite: NeroIntruder
+  Portrait: NeroIntruder, Blanca, ShyStarryRain, Deeshura
+Serperior (0497)
+  Sprite: NeroIntruder
+  Portrait: NeroIntruder, Emboarger, Emmuffin
+Tepig (0498)
+  Sprite: NeroIntruder, Emboarger, NikolaP, 3P1C
+  Portrait: mucrush, Noivern, Emmuffin
+Pignite (0499)
+  Sprite: NeroIntruder, Emboarger
+  Portrait: mucrush, Gust, baronessfaron
+Emboar (0500)
+  Sprite: NeroIntruder, Emboarger
+  Portrait: mucrush, Emboarger, G〜
+Oshawott (0501)
+  Sprite: Emmuffin, ◥θ┴θ◤
+  Portrait: mucrush, Emmuffin
+Dewott (0502)
+  Sprite: JFain
+  Portrait: mucrush, baronessfaron, JFain
+Samurott (0503)
+  Sprite: Top_Kec
+  Portrait: mucrush, Emmuffin
+Samurott-Hisui (0503/0001)
+  Sprite: Top_Kec
+  Portrait: mucrush, Emmuffin
+Patrat (0504)
+  Sprite: Pink_no_tori, baronessfaron
+  Portrait: mucrush, baronessfaron
+Watchog (0505)
+  Sprite: baronessfaron
+  Portrait: mucrush, baronessfaron, ◥θ┴θ◤
+Lillipup (0506)
+  Sprite: baronessfaron
+  Portrait: mucrush, baronessfaron, bwappi
+Herdier (0507)
+  Sprite: LightBlueBlaze
+  Portrait: mucrush, baronessfaron, Caitemis
+Stoutland (0508)
+  Sprite: Wyvernagon, JFain
+  Portrait: Top_Kec, Emmuffin
+Purrloin (0509)
+  Sprite: baronessfaron
+  Portrait: mucrush, baronessfaron
+Liepard (0510)
+  Sprite: LightBlueBlaze
+  Portrait: mucrush, baronessfaron, Emmuffin
+Pansage (0511)
+  Sprite: Pokejavi.
+  Portrait: Top_Kec
+Simisage (0512)
+  Sprite: baronessfaron
+  Portrait: G〜
+Pansear (0513)
+  Sprite: AllPatchedUp
+  Portrait: mucrush, <@!315528859921678336>, Emmuffin, baronessfaron
+Panpour (0515)
+  Sprite: Pokejavi.
+  Portrait: mucrush, Emmuffin, baronessfaron
+Munna (0517)
+  Sprite: baronessfaron, ShyStarryRain
+  Portrait: mucrush, chime, ShyStarryRain, baronessfaron
+Musharna (0518)
+  Sprite: baronessfaron
+  Portrait: mucrush, baronessfaron
+Pidove (0519)
+  Sprite: powercristal, Caitemis
+  Portrait: mucrush, TawnySoup
+Unfezant (0521)
+  Sprite: Top_Kec
+  Portrait: Gust
+Roggenrola (0524)
+  Sprite: powercristal
+  Portrait: mucrush, Gust
+Boldore (0525)
+  Sprite: Soulja
+  Portrait: mucrush, Emmuffin
+Gigalith (0526)
+  Sprite: Soulja
+  Portrait: mucrush, G〜
+Woobat (0527)
+  Sprite: NeroIntruder, ShyStarryRain
+  Portrait: mucrush, Emmuffin
+Swoobat (0528)
+  Sprite: NeroIntruder
+  Portrait: mucrush, Emmuffin
+Drilbur (0529)
+  Sprite: baronessfaron
+  Portrait: mucrush, Gust, Top_Kec
+Excadrill (0530)
+  Sprite: Soulja, Skycloud383
+  Portrait: mucrush, baronessfaron
+Excadrill-Mega (0530/0001)
+  Sprite: Soulja, Skycloud383
+  Portrait: mucrush, baronessfaron
+Audino (0531)
+  Sprite: JFain, baronessfaron, Emmuffin
+  Portrait: mucrush, baronessfaron
+Timburr (0532)
+  Sprite: Katach314
+  Portrait: mucrush, G〜, JustAGunk
+Gurdurr (0533)
+  Sprite: Soulja, Inv3rse, Katach314
+  Portrait: mucrush, G〜
+Conkeldurr (0534)
+  Sprite: Inv3rse, Soulja
+  Portrait: mucrush, Gust
+Tympole (0535)
+  Sprite: JFain
+  Portrait: G〜, JustAGunk
+Palpitoad (0536)
+  Sprite: JFain
+  Portrait: mucrush, G〜, JustAGunk
+Seismitoad (0537)
+  Sprite: Soulja
+  Portrait: mucrush, G〜, JustAGunk
+Sawk (0539)
+  Sprite: Emmuffin
+  Portrait: mucrush, Caitemis, G〜
+Sewaddle (0540)
+  Sprite: Emboarger
+  Portrait: mucrush, Emmuffin
+Swadloon (0541)
+  Sprite: baronessfaron
+  Portrait: mucrush, Emmuffin
+Leavanny (0542)
+  Sprite: baronessfaron, G〜
+  Portrait: mucrush, baronessfaron
+Venipede (0543)
+  Sprite: baronessfaron, pi3.14, Soulja, JFain
+  Portrait: Soulja, Emmuffin
+Whirlipede (0544)
+  Sprite: G〜, Soulja
+  Portrait: G〜
+Scolipede (0545)
+  Sprite: baronessfaron
+  Portrait: 0palite, Emmuffin
+Cottonee (0546)
+  Sprite: Emmuffin
+  Portrait: mucrush, Emmuffin
+Whimsicott (0547)
+  Sprite: JFain
+  Portrait: mucrush, baronessfaron
+Petilil (0548)
+  Sprite: Emmuffin
+  Portrait: mucrush, Ichor, Emmuffin
+Lilligant (0549)
+  Sprite: metalbear, baronessfaron, powercristal, G〜
+  Portrait: Emmuffin
+Lilligant-Hisui (0549/0001)
+  Sprite: metalbear, baronessfaron, powercristal, G〜
+  Portrait: Emmuffin
+Basculin (0550)
+  Sprite: Pink_no_tori
+  Portrait: mucrush, Emboarger, G〜
+Basculin-Blue-Striped (0550/0001)
+  Sprite: Pink_no_tori
+  Portrait: mucrush, Emboarger, G〜
+Basculin-White-Striped (0550/0002)
+  Sprite: Pink_no_tori
+  Portrait: mucrush, Emboarger, G〜
+Sandile (0551)
+  Sprite: Noivern, baronessfaron
+  Portrait: mucrush, Noivern
+Krokorok (0552)
+  Sprite: Soulja
+  Portrait: mucrush, Emmuffin
+Krookodile (0553)
+  Sprite: Soulja
+  Portrait: mucrush, baronessfaron
+Darumaka (0554)
+  Sprite: Pink_no_tori, baronessfaron
+  Portrait: mucrush, Emmuffin
+Darumaka-Galar (0554/0001)
+  Sprite: Pink_no_tori, baronessfaron
+  Portrait: mucrush, Emmuffin
+Darmanitan (0555)
+  Sprite: Soulja, Michael12
+  Portrait: mucrush, G〜
+Darmanitan-Galar (0555/0002)
+  Sprite: Soulja, Michael12
+  Portrait: mucrush, G〜
+Darmanitan-Zen (0555/0001)
+  Sprite: Soulja, Michael12
+  Portrait: mucrush, G〜
+Maractus (0556)
+  Sprite: JFain
+  Portrait: mucrush, baronessfaron
+Dwebble (0557)
+  Sprite: Pink_no_tori, Leif
+  Portrait: mucrush, Emmuffin
+Scraggy (0559)
+  Sprite: JFain, Soulja
+  Portrait: NeroIntruder, Noo, Soulja
+Scrafty (0560)
+  Sprite: baronessfaron
+  Portrait: NeroIntruder, baronessfaron, Emmuffin
+Scrafty-Mega (0560/0001)
+  Sprite: baronessfaron
+  Portrait: NeroIntruder, baronessfaron, Emmuffin
+Sigilyph (0561)
+  Sprite: Soulja
+  Portrait: mucrush, G〜
+Yamask (0562)
+  Sprite: Michael12, baronessfaron
+  Portrait: mucrush, Emmuffin
+Yamask-Galar (0562/0001)
+  Sprite: Michael12, baronessfaron
+  Portrait: mucrush, Emmuffin
+Cofagrigus (0563)
+  Sprite: Pink_no_tori, baronessfaron
+  Portrait: mucrush, Top_Kec
+Archen (0566)
+  Sprite: Soulja
+  Portrait: Emmuffin
+Archeops (0567)
+  Sprite: Top_Kec
+  Portrait: Top_Kec
+Trubbish (0568)
+  Sprite: powercristal, cyboy_bit
+  Portrait: mucrush, Noivern, cyboy_bit, powercristal, Noo
+Garbodor (0569)
+  Sprite: baronessfaron
+  Portrait: mucrush, Emmuffin
+Zorua (0570)
+  Sprite: Emmuffin, baronessfaron
+  Portrait: baronessfaron, MilesFarber
+Zorua-Hisui (0570/0001)
+  Sprite: Emmuffin, baronessfaron
+  Portrait: baronessfaron, MilesFarber
+Zoroark (0571)
+  Sprite: baronessfaron
+  Portrait: 0palite, baronessfaron, Deeshura
+Zoroark-Hisui (0571/0001)
+  Sprite: baronessfaron
+  Portrait: 0palite, baronessfaron, Deeshura
+Minccino (0572)
+  Sprite: baronessfaron, powercristal
+  Portrait: mucrush, baronessfaron
+Cinccino (0573)
+  Sprite: baronessfaron, Emmuffin
+  Portrait: Emmuffin
+Gothita (0574)
+  Sprite: baronessfaron
+  Portrait: mucrush, baronessfaron
+Gothorita (0575)
+  Sprite: JFain, baronessfaron
+  Portrait: mucrush, JFain, baronessfaron
+Gothitelle (0576)
+  Sprite: baronessfaron
+  Portrait: mucrush, baronessfaron
+Solosis (0577)
+  Sprite: ◥θ┴θ◤, Uni
+  Portrait: mucrush, Emmuffin, NOLASMOR
+Duosion (0578)
+  Sprite: powercristal, Caitemis, baronessfaron, Emmuffin
+  Portrait: ◥θ┴θ◤, Magu
+Reuniclus (0579)
+  Sprite: Emmuffin
+  Portrait: mucrush, Emmuffin
+Ducklett (0580)
+  Sprite: baronessfaron
+  Portrait: mucrush, Noo, Emboarger
+Swanna (0581)
+  Sprite: Katach314
+  Portrait: mucrush, Noo, G〜
+Vanillite (0582)
+  Sprite: JFain, baronessfaron
+  Portrait: mucrush, JFain, NOLASMOR
+Vanillish (0583)
+  Sprite: JFain
+  Portrait: mucrush, Precascer, Emboarger, Emmuffin
+Vanilluxe (0584)
+  Sprite: baronessfaron
+  Portrait: G〜
+Deerling (0585)
+  Sprite: baronessfaron
+  Portrait: mucrush, baronessfaron, Emmuffin
+Deerling-Autumn (0585/0002)
+  Sprite: baronessfaron
+  Portrait: mucrush, baronessfaron, Emmuffin
+Deerling-Summer (0585/0001)
+  Sprite: baronessfaron
+  Portrait: mucrush, baronessfaron, Emmuffin
+Deerling-Winter (0585/0003)
+  Sprite: baronessfaron
+  Portrait: mucrush, baronessfaron, Emmuffin
+Sawsbuck (0586)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Sawsbuck-Autumn (0586/0002)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Sawsbuck-Summer (0586/0001)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Sawsbuck-Winter (0586/0003)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Emolga (0587)
+  Sprite: JFain, baronessfaron
+  Portrait: mucrush, LornaWR, Emmuffin
+Karrablast (0588)
+  Sprite: Pink_no_tori, Pokejavi.
+  Portrait: mucrush
+Escavalier (0589)
+  Sprite: JFain
+  Portrait: mucrush, JFain, baronessfaron, Top_Kec
+Foongus (0590)
+  Sprite: JFain
+  Portrait: Gust
+Jellicent (0593)
+  Sprite: G〜
+  Portrait: mucrush, Emmuffin, Soulja
+Alomomola (0594)
+  Sprite: baronessfaron, Inv3rse
+  Portrait: mucrush, Gust, Soulja
+Joltik (0595)
+  Sprite: JFain, baronessfaron
+  Portrait: mucrush, JFain, Top_Kec
+Galvantula (0596)
+  Sprite: JFain
+  Portrait: mucrush, Gust
+Ferroseed (0597)
+  Sprite: G〜, Emmuffin
+  Portrait: mucrush, Fearless-Quit, G〜
+Ferrothorn (0598)
+  Sprite: Top_Kec
+  Portrait: mucrush, G〜
+Klink (0599)
+  Sprite: baronessfaron, stressparticles
+  Portrait: mucrush, Emmuffin
+Klang (0600)
+  Sprite: baronessfaron
+  Portrait: mucrush, Emmuffin
+Klinklang (0601)
+  Sprite: baronessfaron
+  Portrait: mucrush, Emmuffin
+Tynamo (0602)
+  Sprite: mosscoated
+  Portrait: mucrush, Emmuffin
+Eelektrik (0603)
+  Sprite: powercristal, Soulja, Emmuffin
+  Portrait: mucrush, Gust
+Eelektross (0604)
+  Sprite: Soulja
+  Portrait: mucrush, Gust, CeleryGuy, Emmuffin
+Eelektross-Mega (0604/0001)
+  Sprite: Soulja
+  Portrait: mucrush, Gust, CeleryGuy, Emmuffin
+Elgyem (0605)
+  Sprite: Limomon, Soulja
+  Portrait: mucrush, Noo, Soulja
+Beheeyem (0606)
+  Sprite: Soulja
+  Portrait: mucrush, Noo, G〜
+Litwick (0607)
+  Sprite: Emmuffin
+  Portrait: Emmuffin, baronessfaron
+Lampent (0608)
+  Sprite: baronessfaron
+  Portrait: mucrush, Emmuffin
+Chandelure (0609)
+  Sprite: baronessfaron
+  Portrait: mucrush, Precascer, Emmuffin
+Axew (0610)
+  Sprite: JFain, baronessfaron, G〜, FrivolousAqua
+  Portrait: mucrush, Blanca, Top_Kec, G〜
+Fraxure (0611)
+  Sprite: Top_Kec
+  Portrait: mucrush, Deeshura
+Haxorus (0612)
+  Sprite: Pink_no_tori, baronessfaron, Deeshura
+  Portrait: mucrush, Emmuffin, Soulja
+Cubchoo (0613)
+  Sprite: Emboarger
+  Portrait: Miju, G〜
+Beartic (0614)
+  Sprite: baronessfaron
+  Portrait: mucrush, Gust
+Cryogonal (0615)
+  Sprite: baronessfaron
+  Portrait: mucrush, G〜
+Accelgor (0617)
+  Sprite: Johanne2
+  Portrait: mucrush, baronessfaron, Top_Kec
+Stunfisk (0618)
+  Sprite: Emmuffin
+  Portrait: mucrush, Emboarger, G〜
+Mienfoo (0619)
+  Sprite: JFain
+  Portrait: Fresco
+Mienshao (0620)
+  Sprite: baronessfaron
+  Portrait: mucrush, <@!104090628937220096>, baronessfaron
+Druddigon (0621)
+  Sprite: baronessfaron
+  Portrait: mucrush, Deeshura
+Golett (0622)
+  Sprite: Soulja
+  Portrait: baronessfaron, Soulja
+Golurk (0623)
+  Sprite: JFain, Soulja, baronessfaron
+  Portrait: baronessfaron
+Pawniard (0624)
+  Sprite: AikoMaiko, baronessfaron
+  Portrait: mucrush, Noivern, baronessfaron
+Bisharp (0625)
+  Sprite: Emmuffin
+  Portrait: mucrush, Emmuffin
+Rufflet (0627)
+  Sprite: baronessfaron, ◥θ┴θ◤
+  Portrait: mucrush, Emmuffin, Ichor
+Braviary (0628)
+  Sprite: Caitemis
+  Portrait: mucrush, Noo
+Braviary-Hisui (0628/0001)
+  Sprite: Caitemis
+  Portrait: mucrush, Noo
+Vullaby (0629)
+  Sprite: baronessfaron
+  Portrait: mucrush, Emmuffin
+Mandibuzz (0630)
+  Sprite: powercristal
+  Portrait: mucrush, Emmuffin
+Heatmor (0631)
+  Sprite: baronessfaron
+  Portrait: mucrush, baronessfaron
+Durant (0632)
+  Sprite: baronessfaron
+  Portrait: mucrush, baronessfaron
+Deino (0633)
+  Sprite: Jhony-Rex, Emboarger, Uni
+  Portrait: mucrush, Caitemis
+Zweilous (0634)
+  Sprite: Pink_no_tori, baronessfaron
+  Portrait: mucrush, Emmuffin
+Hydreigon (0635)
+  Sprite: Top_Kec
+  Portrait: mucrush, baronessfaron, JustAGunk
+Larvesta (0636)
+  Sprite: baronessfaron
+  Portrait: mucrush, G〜, baronessfaron
+Volcarona (0637)
+  Sprite: powercristal, Emmuffin, pi3.14, Soulja
+  Portrait: mucrush, G〜, Deeshura
+Cobalion (0638)
+  Sprite: powercristal, Noo, Deeshura
+  Portrait: mucrush, Noo, Deeshura
+Terrakion (0639)
+  Sprite: Emmuffin
+  Portrait: mucrush, Noo, G〜
+Virizion (0640)
+  Sprite: baronessfaron
+  Portrait: <@!557599571170033664>, baronessfaron
+Tornadus (0641)
+  Sprite: JFain, Top_Kec
+  Portrait: G〜
+Thundurus (0642)
+  Sprite: Top_Kec
+  Portrait: G〜
+Reshiram (0643)
+  Sprite: Top_Kec
+  Portrait: mucrush, CamusZekeSirius, Emmuffin
+Zekrom (0644)
+  Sprite: Top_Kec
+  Portrait: mucrush, CamusZekeSirius, baronessfaron
+Landorus (0645)
+  Sprite: Top_Kec
+  Portrait: G〜
+Landorus-Therian (0645/0001)
+  Sprite: Top_Kec
+  Portrait: G〜
+Kyurem (0646)
+  Sprite: Emmuffin
+  Portrait: Noo
+Kyurem-Black (0646/0001)
+  Sprite: Emmuffin
+  Portrait: Noo
+Kyurem-White (0646/0002)
+  Sprite: Emmuffin
+  Portrait: Noo
+Keldeo (0647)
+  Sprite: baronessfaron
+  Portrait: mucrush, <@!557599571170033664>, Ichor, Fingernails
+Meloetta (0648)
+  Sprite: baronessfaron, Ariakyu
+  Portrait: Morei, Deleca7755, Emboarger, SkeleSpider, Ariakyu
+Meloetta-Pirouette (0648/0001)
+  Sprite: baronessfaron, Ariakyu
+  Portrait: Morei, Deleca7755, Emboarger, SkeleSpider, Ariakyu
+Genesect (0649)
+  Sprite: Emboarger
+  Portrait: mucrush, chime
+Genesect-Burn (0649/0003)
+  Sprite: Emboarger
+  Portrait: mucrush, chime
+Genesect-Chill (0649/0004)
+  Sprite: Emboarger
+  Portrait: mucrush, chime
+Genesect-Douse (0649/0001)
+  Sprite: Emboarger
+  Portrait: mucrush, chime
+Genesect-Shock (0649/0002)
+  Sprite: Emboarger
+  Portrait: mucrush, chime
+Chespin (0650)
+  Sprite: Emmuffin, G〜
+  Portrait: Noo, Emmuffin
+Quilladin (0651)
+  Sprite: ◥θ┴θ◤, baronessfaron, Soulja
+  Portrait: baronessfaron, JustAGunk
+Chesnaught (0652)
+  Sprite: Soulja
+  Portrait: Soulja
+Fennekin (0653)
+  Sprite: Smalusion, Emmuffin, XModxGodX
+  Portrait: Smalusion, G〜, Deeshura
+Braixen (0654)
+  Sprite: Emmuffin, baronessfaron
+  Portrait: Waffluffe, Emmuffin
+Delphox (0655)
+  Sprite: Jhony-Rex, Emmuffin
+  Portrait: baronessfaron, Emmuffin
+Froakie (0656)
+  Sprite: Emmuffin
+  Portrait: C_Pariah, Emmuffin, G〜, Cloudy, ◥θ┴θ◤, baronessfaron
+Frogadier (0657)
+  Sprite: Caitemis
+  Portrait: baronessfaron, ◥θ┴θ◤, NOLASMOR, JustAGunk
+Greninja (0658)
+  Sprite: Jhony-Rex, ◥θ┴θ◤, Soulja
+  Portrait: Emmuffin
+Bunnelby (0659)
+  Sprite: pi3.14, baronessfaron
+  Portrait: baronessfaron
+Diggersby (0660)
+  Sprite: pi3.14, Soulja
+  Portrait: Aviivix, Morei
+Fletchling (0661)
+  Sprite: Axcel
+  Portrait: Emmuffin
+Fletchinder (0662)
+  Sprite: Emmuffin, Soulja
+  Portrait: Aviivix, Chesyon, Soulja, Emmuffin
+Talonflame (0663)
+  Sprite: Michael12, Soulja, Emmuffin
+  Portrait: G〜
+Scatterbug (0664)
+  Sprite: Riodise, baronessfaron
+  Portrait: Emboarger, G〜
+Spewpa (0665)
+  Sprite: Emmuffin, baronessfaron
+  Portrait: Emmuffin
+Vivillon (0666)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Vivillon-Archipelago (0666/0009)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Vivillon-Continental (0666/0004)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Vivillon-Elegant (0666/0006)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Vivillon-Fancy (0666/0018)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Vivillon-Garden (0666/0005)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Vivillon-High Plains (0666/0010)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Vivillon-Icy Snow (0666/0001)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Vivillon-Jungle (0666/0017)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Vivillon-Marine (0666/0008)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Vivillon-Modern (0666/0007)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Vivillon-Monsoon (0666/0013)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Vivillon-Ocean (0666/0016)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Vivillon-Pokeball (0666/0019)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Vivillon-Polar (0666/0002)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Vivillon-River (0666/0012)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Vivillon-Sandstorm (0666/0011)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Vivillon-Savanna (0666/0014)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Vivillon-Sun (0666/0015)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Vivillon-Tundra (0666/0003)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Litleo (0667)
+  Sprite: Caitemis
+  Portrait: baronessfaron, G〜
+Flabébé (0669)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Flabébé-Blue (0669/0003)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Flabébé-Orange (0669/0002)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Flabébé-White (0669/0004)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Flabébé-Yellow (0669/0001)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Floette (0670)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Floette-Blue (0670/0003)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Floette-Eternal (0670/0005)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Floette-Mega (0670/0006)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Floette-Orange (0670/0002)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Floette-White (0670/0004)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Floette-Yellow (0670/0001)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Florges (0671)
+  Sprite: baronessfaron
+  Portrait: baronessfaron, Emmuffin
+Florges-Blue (0671/0003)
+  Sprite: baronessfaron
+  Portrait: baronessfaron, Emmuffin
+Florges-Orange (0671/0002)
+  Sprite: baronessfaron
+  Portrait: baronessfaron, Emmuffin
+Florges-White (0671/0004)
+  Sprite: baronessfaron
+  Portrait: baronessfaron, Emmuffin
+Florges-Yellow (0671/0001)
+  Sprite: baronessfaron
+  Portrait: baronessfaron, Emmuffin
+Skiddo (0672)
+  Sprite: Emmuffin, TawnySoup
+  Portrait: Emmuffin, TawnySoup
+Gogoat (0673)
+  Sprite: JFain
+  Portrait: G〜
+Pancham (0674)
+  Sprite: baronessfaron
+  Portrait: Emmuffin
+Pangoro (0675)
+  Sprite: Soulja
+  Portrait: Emmuffin, baronessfaron, Soulja
+Furfrou (0676)
+  Sprite: baronessfaron
+  Portrait: Aviivix, deltaflare, ◥θ┴θ◤, NeonCityRain
+Furfrou-Kabuki (0676/0008)
+  Sprite: baronessfaron
+  Portrait: Aviivix, deltaflare, ◥θ┴θ◤, NeonCityRain
+Espurr (0677)
+  Sprite: NeroIntruder
+  Portrait: baronessfaron
+Meowstic (0678)
+  Sprite: NeroIntruder, Emmuffin
+  Portrait: NeroIntruder, Dutch-Spaniard, Emmuffin
+Honedge (0679)
+  Sprite: JFain, G〜, Emmuffin
+  Portrait: namu, Caitemis, G〜, Emmuffin
+Doublade (0680)
+  Sprite: Emmuffin
+  Portrait: baronessfaron
+Aegislash (0681)
+  Sprite: Top_Kec
+  Portrait: baronessfaron, Emmuffin
+Aegislash-Blade (0681/0001)
+  Sprite: Top_Kec
+  Portrait: baronessfaron, Emmuffin
+Spritzee (0682)
+  Sprite: baronessfaron
+  Portrait: baronessfaron, Caitemis
+Aromatisse (0683)
+  Sprite: baronessfaron, stressparticles
+  Portrait: baronessfaron
+Swirlix (0684)
+  Sprite: baronessfaron, mixy:3
+  Portrait: baronessfaron, mixy:3
+Slurpuff (0685)
+  Sprite: mixy:3
+  Portrait: baronessfaron, mixy:3
+Inkay (0686)
+  Sprite: baronessfaron
+  Portrait: Aviivix, NOLASMOR
+Malamar (0687)
+  Sprite: Soulja, pi3.14, JFain
+  Portrait: baronessfaron
+Binacle (0688)
+  Sprite: Soulja
+  Portrait: baronessfaron
+Barbaracle (0689)
+  Sprite: Soulja
+  Portrait: G〜, Soulja
+Skrelp (0690)
+  Sprite: Top_Kec
+  Portrait: baronessfaron, brookriver
+Dragalge (0691)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Dragalge-Mega (0691/0001)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Clauncher (0692)
+  Sprite: Jhony-Rex, baronessfaron
+  Portrait: baronessfaron
+Clawitzer (0693)
+  Sprite: Pink_no_tori, baronessfaron
+  Portrait: baronessfaron
+Helioptile (0694)
+  Sprite: Emmuffin, Leif
+  Portrait: Noo
+Heliolisk (0695)
+  Sprite: Emmuffin
+  Portrait: Noo, Emmuffin
+Tyrunt (0696)
+  Sprite: NeroIntruder, baronessfaron, Tainted#3886
+  Portrait: NeroIntruder
+Tyrantrum (0697)
+  Sprite: Soulja, Jhony-Rex
+  Portrait: NeroIntruder, Soulja
+Amaura (0698)
+  Sprite: Emmuffin
+  Portrait: Emmuffin
+Aurorus (0699)
+  Sprite: Emmuffin
+  Portrait: Emmuffin
+Sylveon (0700)
+  Sprite: baronessfaron
+  Portrait: Emmuffin, MilesFarber, <@!727245570191786085>, NeonCityRain
+Hawlucha (0701)
+  Sprite: Emmuffin
+  Portrait: Soulja
+Hawlucha-Mega (0701/0001)
+  Sprite: Emmuffin
+  Portrait: Soulja
+Dedenne (0702)
+  Sprite: Inv3rse, baronessfaron
+  Portrait: Emmuffin, Top_Kec
+Carbink (0703)
+  Sprite: Caitemis
+  Portrait: baronessfaron, G〜, Emmuffin, Luca
+Goomy (0704)
+  Sprite: Emmuffin
+  Portrait: RacieB
+Sliggoo (0705)
+  Sprite: NeroIntruder, Emmuffin
+  Portrait: baronessfaron
+Sliggoo-Hisui (0705/0001)
+  Sprite: NeroIntruder, Emmuffin
+  Portrait: baronessfaron
+Goodra (0706)
+  Sprite: Emmuffin
+  Portrait: baronessfaron
+Goodra-Hisui (0706/0001)
+  Sprite: Emmuffin
+  Portrait: baronessfaron
+Klefki (0707)
+  Sprite: ◥θ┴θ◤, Emmuffin
+  Portrait: baronessfaron, ◥θ┴θ◤
+Phantump (0708)
+  Sprite: Emmuffin, ShyStarryRain
+  Portrait: baronessfaron, <@!218959749276893184>
+Trevenant (0709)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Pumpkaboo (0710)
+  Sprite: baronessfaron
+  Portrait: baronessfaron, G〜
+Pumpkaboo-Large (0710/0002)
+  Sprite: baronessfaron
+  Portrait: baronessfaron, G〜
+Pumpkaboo-Small (0710/0001)
+  Sprite: baronessfaron
+  Portrait: baronessfaron, G〜
+Pumpkaboo-Super (0710/0003)
+  Sprite: baronessfaron
+  Portrait: baronessfaron, G〜
+Gourgeist (0711)
+  Sprite: JFain, baronessfaron
+  Portrait: baronessfaron, JFain, Soulja, Emmuffin
+Gourgeist-Super (0711/0003)
+  Sprite: JFain, baronessfaron
+  Portrait: baronessfaron, JFain, Soulja, Emmuffin
+Bergmite (0712)
+  Sprite: baronessfaron
+  Portrait: Noivern, <ElGian>
+Avalugg (0713)
+  Sprite: baronessfaron
+  Portrait: Noivern
+Avalugg-Hisui (0713/0001)
+  Sprite: baronessfaron
+  Portrait: Noivern
+Noibat (0714)
+  Sprite: JFain, Emboarger, G〜, baronessfaron
+  Portrait: Noivern, Azifel, Caitemis
+Noivern (0715)
+  Sprite: Soulja, Top_Kec
+  Portrait: Noivern, TawnySoup, G〜
+Xerneas (0716)
+  Sprite: baronessfaron
+  Portrait: JkKU　(Jenrikku), Emboarger, baronessfaron, ◥θ┴θ◤
+Yveltal (0717)
+  Sprite: Deleca7755, Top_Kec
+  Portrait: Top_Kec
+Zygarde (0718)
+  Sprite: Soulja, Jhony-Rex, Emmuffin, Deeshura, DeltaL
+  Portrait: Emboarger, Noo
+Zygarde-10% (0718/0001)
+  Sprite: Soulja, Jhony-Rex, Emmuffin, Deeshura, DeltaL
+  Portrait: Emboarger, Noo
+Zygarde-Complete (0718/0002)
+  Sprite: Soulja, Jhony-Rex, Emmuffin, Deeshura, DeltaL
+  Portrait: Emboarger, Noo
+Zygarde-Mega (0718/0005)
+  Sprite: Soulja, Jhony-Rex, Emmuffin, Deeshura, DeltaL
+  Portrait: Emboarger, Noo
+Diancie (0719)
+  Sprite: Emmuffin
+  Portrait: baronessfaron, <@!666846584310464552>
+Diancie-Mega (0719/0001)
+  Sprite: Emmuffin
+  Portrait: baronessfaron, <@!666846584310464552>
+Hoopa (0720)
+  Sprite: programmedsleepstate
+  Portrait: programmedsleepstate
+Hoopa-Unbound (0720/0001)
+  Sprite: programmedsleepstate
+  Portrait: programmedsleepstate
+Volcanion (0721)
+  Sprite: Dejais
+  Portrait: Top_Kec
+Rowlet (0722)
+  Sprite: Reimu\_needs\_$$$, Emmuffin
+  Portrait: Emmuffin
+Dartrix (0723)
+  Sprite: Reimu\_needs\_$$$
+  Portrait: Reimu\_needs\_$$$, ◥θ┴θ◤, JustAGunk
+Decidueye (0724)
+  Sprite: Reimu\_needs\_$$$, Audino
+  Portrait: baronessfaron, Top_Kec
+Decidueye-Hisui (0724/0001)
+  Sprite: Reimu\_needs\_$$$, Audino
+  Portrait: baronessfaron, Top_Kec
+Litten (0725)
+  Sprite: Top_Kec
+  Portrait: Waffluffe, Caitemis, Top_Kec, Emmuffin
+Torracat (0726)
+  Sprite: baronessfaron, ◥θ┴θ◤, Kawaiitron
+  Portrait: baronessfaron
+Incineroar (0727)
+  Sprite: avalancheman, G〜, mixy:3
+  Portrait: baronessfaron
+Popplio (0728)
+  Sprite: ◥θ┴θ◤, JFain
+  Portrait: Fable, ◥θ┴θ◤, Emmuffin
+Brionne (0729)
+  Sprite: ◥θ┴θ◤, baronessfaron
+  Portrait: baronessfaron, Top_Kec
+Primarina (0730)
+  Sprite: baronessfaron, ◥θ┴θ◤, JFain
+  Portrait: <@!225139021079117824>, Emboarger, ◥θ┴θ◤, baronessfaron
+Pikipek (0731)
+  Sprite: FlowerSnek
+  Portrait: Aviivix, Morei, NOLASMOR
+Toucannon (0733)
+  Sprite: G〜
+  Portrait: G〜
+Yungoos (0734)
+  Sprite: baronessfaron
+  Portrait: Emmuffin
+Grubbin (0736)
+  Sprite: Soulja
+  Portrait: JFain
+Charjabug (0737)
+  Sprite: Soulja
+  Portrait: Deeshura
+Vikavolt (0738)
+  Sprite: Soulja
+  Portrait: baronessfaron
+Crabrawler (0739)
+  Sprite: Soulja
+  Portrait: Emmuffin
+Crabominable (0740)
+  Sprite: Soulja
+  Portrait: Emmuffin, Soulja
+Oricorio (0741)
+  Sprite: baronessfaron
+  Portrait: Emmuffin, Top_Kec
+Oricorio-Pa'u (0741/0002)
+  Sprite: baronessfaron
+  Portrait: Emmuffin, Top_Kec
+Oricorio-Pom-Pom (0741/0001)
+  Sprite: baronessfaron
+  Portrait: Emmuffin, Top_Kec
+Oricorio-Sensu (0741/0003)
+  Sprite: baronessfaron
+  Portrait: Emmuffin, Top_Kec
+Cutiefly (0742)
+  Sprite: baronessfaron, Mitsubachi, Emmuffin
+  Portrait: baronessfaron, NOLASMOR
+Ribombee (0743)
+  Sprite: baronessfaron
+  Portrait: Emmuffin
+Rockruff (0744)
+  Sprite: JFain, baronessfaron
+  Portrait: XModxGodX, JFain, Emmuffin
+Lycanroc (0745)
+  Sprite: baronessfaron, Emmuffin, JFain
+  Portrait: Fable, Emmuffin
+Lycanroc-Dusk (0745/0002)
+  Sprite: baronessfaron, Emmuffin, JFain
+  Portrait: Fable, Emmuffin
+Lycanroc-Midnight (0745/0001)
+  Sprite: baronessfaron, Emmuffin, JFain
+  Portrait: Fable, Emmuffin
+Wishiwashi (0746)
+  Sprite: baronessfaron
+  Portrait: chime
+Wishiwashi-School (0746/0001)
+  Sprite: baronessfaron
+  Portrait: chime
+Mareanie (0747)
+  Sprite: baronessfaron
+  Portrait: Aviivix, baronessfaron
+Toxapex (0748)
+  Sprite: baronessfaron
+  Portrait: G〜
+Mudbray (0749)
+  Sprite: Ichor, bwappi
+  Portrait: Emboarger, bwappi
+Mudsdale (0750)
+  Sprite: bwappi
+  Portrait: bwappi
+Dewpider (0751)
+  Sprite: Soulja
+  Portrait: Soulja
+Araquanid (0752)
+  Sprite: Soulja
+  Portrait: Soulja
+Fomantis (0753)
+  Sprite: Emmuffin
+  Portrait: Aviivix, Emmuffin
+Lurantis (0754)
+  Sprite: baronessfaron
+  Portrait: baronessfaron, <@!228201428177387523>, Emmuffin
+Morelull (0755)
+  Sprite: baronessfaron
+  Portrait: Emmuffin
+Salandit (0757)
+  Sprite: baronessfaron, Soulja
+  Portrait: Top_Kec, baronessfaron
+Salazzle (0758)
+  Sprite: JFain, baronessfaron, Soulja
+  Portrait: JFain, baronessfaron
+Stufful (0759)
+  Sprite: JFain
+  Portrait: baronessfaron, G〜
+Bewear (0760)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Bounsweet (0761)
+  Sprite: baronessfaron
+  Portrait: baronessfaron, NOLASMOR
+Steenee (0762)
+  Sprite: JFain
+  Portrait: JFain, Morei, G〜
+Tsareena (0763)
+  Sprite: baronessfaron
+  Portrait: JFain, baronessfaron
+Comfey (0764)
+  Sprite: baronessfaron
+  Portrait: Emmuffin, baronessfaron, G〜
+Passimian (0766)
+  Sprite: baronessfaron
+  Portrait: G〜
+Wimpod (0767)
+  Sprite: Soulja
+  Portrait: Aviivix, Emboarger, Soulja
+Golisopod (0768)
+  Sprite: JFain, Soulja, Michael12
+  Portrait: Deleca7755, Soulja
+Sandygast (0769)
+  Sprite: Emmuffin
+  Portrait: JFain, Emmuffin
+Palossand (0770)
+  Sprite: baronessfaron
+  Portrait: Emmuffin
+Pyukumuku (0771)
+  Sprite: G〜, Soulja
+  Portrait: Emmuffin, Soulja
+Type: Null (0772)
+  Sprite: Top_Kec
+  Portrait: 0palite, Caitemis, baronessfaron
+Silvally (0773)
+  Sprite: Top_Kec
+  Portrait: 0palite, Emboarger, Caitemis, Emmuffin
+Silvally-Bug (0773/0006)
+  Sprite: Top_Kec
+  Portrait: 0palite, Emboarger, Caitemis, Emmuffin
+Silvally-Dark (0773/0016)
+  Sprite: Top_Kec
+  Portrait: 0palite, Emboarger, Caitemis, Emmuffin
+Silvally-Dragon (0773/0015)
+  Sprite: Top_Kec
+  Portrait: 0palite, Emboarger, Caitemis, Emmuffin
+Silvally-Electric (0773/0012)
+  Sprite: Top_Kec
+  Portrait: 0palite, Emboarger, Caitemis, Emmuffin
+Silvally-Fairy (0773/0017)
+  Sprite: Top_Kec
+  Portrait: 0palite, Emboarger, Caitemis, Emmuffin
+Silvally-Fighting (0773/0001)
+  Sprite: Top_Kec
+  Portrait: 0palite, Emboarger, Caitemis, Emmuffin
+Silvally-Fire (0773/0009)
+  Sprite: Top_Kec
+  Portrait: 0palite, Emboarger, Caitemis, Emmuffin
+Silvally-Flying (0773/0002)
+  Sprite: Top_Kec
+  Portrait: 0palite, Emboarger, Caitemis, Emmuffin
+Silvally-Ghost (0773/0007)
+  Sprite: Top_Kec
+  Portrait: 0palite, Emboarger, Caitemis, Emmuffin
+Silvally-Grass (0773/0011)
+  Sprite: Top_Kec
+  Portrait: 0palite, Emboarger, Caitemis, Emmuffin
+Silvally-Ground (0773/0004)
+  Sprite: Top_Kec
+  Portrait: 0palite, Emboarger, Caitemis, Emmuffin
+Silvally-Ice (0773/0014)
+  Sprite: Top_Kec
+  Portrait: 0palite, Emboarger, Caitemis, Emmuffin
+Silvally-Poison (0773/0003)
+  Sprite: Top_Kec
+  Portrait: 0palite, Emboarger, Caitemis, Emmuffin
+Silvally-Psychic (0773/0013)
+  Sprite: Top_Kec
+  Portrait: 0palite, Emboarger, Caitemis, Emmuffin
+Silvally-Rock (0773/0005)
+  Sprite: Top_Kec
+  Portrait: 0palite, Emboarger, Caitemis, Emmuffin
+Silvally-Steel (0773/0008)
+  Sprite: Top_Kec
+  Portrait: 0palite, Emboarger, Caitemis, Emmuffin
+Silvally-Water (0773/0010)
+  Sprite: Top_Kec
+  Portrait: 0palite, Emboarger, Caitemis, Emmuffin
+Minior (0774)
+  Sprite: baronessfaron
+  Portrait: Waffluffe, baronessfaron
+Minior-Blue (0774/0005)
+  Sprite: baronessfaron
+  Portrait: Waffluffe, baronessfaron
+Minior-Green (0774/0004)
+  Sprite: baronessfaron
+  Portrait: Waffluffe, baronessfaron
+Minior-Indigo (0774/0006)
+  Sprite: baronessfaron
+  Portrait: Waffluffe, baronessfaron
+Minior-Orange (0774/0002)
+  Sprite: baronessfaron
+  Portrait: Waffluffe, baronessfaron
+Minior-Violet (0774/0007)
+  Sprite: baronessfaron
+  Portrait: Waffluffe, baronessfaron
+Minior-Yellow (0774/0003)
+  Sprite: baronessfaron
+  Portrait: Waffluffe, baronessfaron
+Komala (0775)
+  Sprite: Emmuffin
+  Portrait: Top_Kec
+Turtonator (0776)
+  Sprite: Emmuffin
+  Portrait: Noo, TawnySoup
+Togedemaru (0777)
+  Sprite: Emmuffin
+  Portrait: Emmuffin
+Mimikyu (0778)
+  Sprite: JFain, G〜, baronessfaron
+  Portrait: JFain, Emmuffin
+Mimikyu-Busted (0778/0001)
+  Sprite: JFain, G〜, baronessfaron
+  Portrait: JFain, Emmuffin
+Bruxish (0779)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Drampa (0780)
+  Sprite: Emmuffin
+  Portrait: baronessfaron, Soulja
+Drampa-Mega (0780/0001)
+  Sprite: Emmuffin
+  Portrait: baronessfaron, Soulja
+Dhelmise (0781)
+  Sprite: baronessfaron
+  Portrait: JuanmaSG, Emmuffin
+Jangmo-o (0782)
+  Sprite: Top_Kec, Soulja
+  Portrait: baronessfaron
+Hakamo-o (0783)
+  Sprite: Top_Kec
+  Portrait: G〜
+Kommo-o (0784)
+  Sprite: Top_Kec
+  Portrait: Emmuffin, Soulja
+Tapu Koko (0785)
+  Sprite: baronessfaron
+  Portrait: XxWindpawxX, baronessfaron
+Tapu Lele (0786)
+  Sprite: baronessfaron
+  Portrait: XxWindpawxX, baronessfaron
+Tapu Bulu (0787)
+  Sprite: JFain
+  Portrait: XxWindpawxX, baronessfaron
+Tapu Fini (0788)
+  Sprite: JFain, baronessfaron
+  Portrait: XxWindpawxX, baronessfaron
+Cosmog (0789)
+  Sprite: Emboarger, Yari
+  Portrait: XxWindpawxX, Emboarger, G〜
+Cosmoem (0790)
+  Sprite: baronessfaron
+  Portrait: Emboarger
+Solgaleo (0791)
+  Sprite: nataniel-sama
+  Portrait: 0palite, Emboarger, G〜
+Lunala (0792)
+  Sprite: baronessfaron
+  Portrait: Deeshura
+Nihilego (0793)
+  Sprite: Emmuffin
+  Portrait: gromchurch, Noivern, Emboarger
+Buzzwole (0794)
+  Sprite: Top_Kec, Soulja
+  Portrait: Emboarger, Soulja
+Pheromosa (0795)
+  Sprite: JFain, baronessfaron, Emmuffin
+  Portrait: JFain, baronessfaron
+Xurkitree (0796)
+  Sprite: Top_Kec
+  Portrait: Emmuffin, Top_Kec
+Celesteela (0797)
+  Sprite: Top_Kec
+  Portrait: Emboarger, baronessfaron
+Kartana (0798)
+  Sprite: Top_Kec, Soulja
+  Portrait: JFain, Emboarger
+Guzzlord (0799)
+  Sprite: Top_Kec
+  Portrait: Emboarger
+Necrozma (0800)
+  Sprite: Jhony-Rex, Top_Kec, Deeshura
+  Portrait: 0palite, Emboarger, baronessfaron
+Necrozma-Ultra (0800/0003)
+  Sprite: Jhony-Rex, Top_Kec, Deeshura
+  Portrait: 0palite, Emboarger, baronessfaron
+Magearna (0801)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Magearna-Original (0801/0001)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Marshadow (0802)
+  Sprite: Dejais
+  Portrait: Top_Kec
+Poipole (0803)
+  Sprite: Emboarger
+  Portrait: XxWindpawxX, Emboarger
+Naganadel (0804)
+  Sprite: Top_Kec
+  Portrait: Emboarger
+Stakataka (0805)
+  Sprite: Top_Kec
+  Portrait: Emboarger, Top_Kec
+Blacephalon (0806)
+  Sprite: Top_Kec
+  Portrait: Emboarger
+Zeraora (0807)
+  Sprite: Emmuffin, Caitemis
+  Portrait: Emmuffin, Top_Kec
+Zeraora-Mega (0807/0001)
+  Sprite: Emmuffin, Caitemis
+  Portrait: Emmuffin, Top_Kec
+Meltan (0808)
+  Sprite: FlowerSnek
+  Portrait: <@!589906152708505648>, dede6giu, dariosparks, G〜
+Melmetal (0809)
+  Sprite: Jhony-Rex, DeltaL, Soulja
+  Portrait: G〜
+Grookey (0810)
+  Sprite: bwappi, JFain
+  Portrait: EzerArt, G〜, JustAGunk
+Thwackey (0811)
+  Sprite: baronessfaron
+  Portrait: Emmuffin, JustAGunk
+Rillaboom (0812)
+  Sprite: baronessfaron
+  Portrait: G〜, JustAGunk
+Scorbunny (0813)
+  Sprite: NeroIntruder, Emmuffin
+  Portrait: NeroIntruder, Emmuffin
+Raboot (0814)
+  Sprite: Emmuffin
+  Portrait: NeroIntruder, Emmuffin
+Cinderace (0815)
+  Sprite: NeroIntruder
+  Portrait: NeroIntruder, Emmuffin
+Sobble (0816)
+  Sprite: JFain, G〜, baronessfaron
+  Portrait: Emmuffin, G〜
+Drizzile (0817)
+  Sprite: JFain
+  Portrait: Emmuffin
+Inteleon (0818)
+  Sprite: TawnySoup
+  Portrait: Emmuffin, TawnySoup
+Skwovet (0819)
+  Sprite: Jhony-Rex, Soulja
+  Portrait: G〜
+Greedent (0820)
+  Sprite: Jhony-Rex, Soulja
+  Portrait: Emboarger, G〜
+Rookidee (0821)
+  Sprite: Michael12, Soulja, Caitemis
+  Portrait: G〜, Cloudy
+Corvisquire (0822)
+  Sprite: Emmuffin
+  Portrait: EzerArt, Emmuffin
+Corviknight (0823)
+  Sprite: nataniel-sama, ◥θ┴θ◤, G〜, Soulja
+  Portrait: EzerArt, Soulja
+Blipbug (0824)
+  Sprite: Soulja
+  Portrait: Emmuffin
+Dottler (0825)
+  Sprite: Soulja
+  Portrait: Emmuffin
+Orbeetle (0826)
+  Sprite: Jhony-Rex, Soulja
+  Portrait: baronessfaron
+Nickit (0827)
+  Sprite: Top_Kec
+  Portrait: Ddragon, Waffluffe, EzerArt, Top_Kec
+Thievul (0828)
+  Sprite: Smalusion
+  Portrait: Ddragon, Precascer, EzerArt, Emmuffin
+Gossifleur (0829)
+  Sprite: baronessfaron
+  Portrait: Emmuffin, baronessfaron
+Eldegoss (0830)
+  Sprite: Top_Kec, Emmuffin
+  Portrait: EzerArt, Emmuffin, Soulja
+Wooloo (0831)
+  Sprite: Emmuffin, JFain
+  Portrait: Emmuffin
+Dubwool (0832)
+  Sprite: Top_Kec
+  Portrait: G〜, Emmuffin
+Chewtle (0833)
+  Sprite: nataniel-sama, Emmuffin, Soulja
+  Portrait: EzerArt, Emmuffin
+Drednaw (0834)
+  Sprite: nataniel-sama, Soulja
+  Portrait: Noivern, EzerArt, Emmuffin
+Yamper (0835)
+  Sprite: RelicCipher, baronessfaron, Emmuffin
+  Portrait: RelicCipher
+Boltund (0836)
+  Sprite: Top_Kec
+  Portrait: Emmuffin, Gust
+Applin (0840)
+  Sprite: JFain, Emmuffin
+  Portrait: eon, Emmuffin
+Flapple (0841)
+  Sprite: JFain, Emmuffin
+  Portrait: EzerArt, Emboarger, HopeBurnsBright2008
+Appletun (0842)
+  Sprite: Emmuffin
+  Portrait: Emmuffin
+Silicobra (0843)
+  Sprite: Soulja
+  Portrait: Jelly, NikolaP, NeonCityRain
+Sandaconda (0844)
+  Sprite: Soulja
+  Portrait: baronessfaron, Soulja
+Cramorant (0845)
+  Sprite: G〜, Emmuffin, Top_Kec
+  Portrait: G〜
+Arrokuda (0846)
+  Sprite: Jhony-Rex, Noo, Caitemis
+  Portrait: Caitemis
+Barraskewda (0847)
+  Sprite: Soulja
+  Portrait: baronessfaron
+Toxel (0848)
+  Sprite: baronessfaron
+  Portrait: Waffluffe, Emboarger, EzerArt, Emmuffin
+Toxtricity (0849)
+  Sprite: baronessfaron
+  Portrait: Noo, Precascer, Emmuffin
+Toxtricity-Low-Key (0849/0001)
+  Sprite: baronessfaron
+  Portrait: Noo, Precascer, Emmuffin
+Sizzlipede (0850)
+  Sprite: Soulja
+  Portrait: Emmuffin
+Centiskorch (0851)
+  Sprite: Soulja
+  Portrait: baronessfaron
+Clobbopus (0852)
+  Sprite: Emmuffin, Uni
+  Portrait: Emboarger, Emmuffin
+Grapploct (0853)
+  Sprite: Soulja
+  Portrait: Soulja
+Sinistea (0854)
+  Sprite: JFain, baronessfaron
+  Portrait: JFain, EzerArt, ShyStarryRain, baronessfaron
+Polteageist (0855)
+  Sprite: JFain
+  Portrait: Ddragon, EzerArt, Emmuffin
+Hatenna (0856)
+  Sprite: baronessfaron
+  Portrait: Waffluffe, baronessfaron, EzerArt
+Hattrem (0857)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Hatterene (0858)
+  Sprite: JFain, baronessfaron
+  Portrait: baronessfaron, JFain
+Impidimp (0859)
+  Sprite: baronessfaron
+  Portrait: Emmuffin
+Morgrem (0860)
+  Sprite: JFain, Soulja
+  Portrait: JFain, EzerArt, baronessfaron
+Grimmsnarl (0861)
+  Sprite: baronessfaron
+  Portrait: EzerArt, G〜
+Obstagoon (0862)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Perrserker (0863)
+  Sprite: Johanne2
+  Portrait: baronessfaron
+Cursola (0864)
+  Sprite: JFain
+  Portrait: Emmuffin
+Sirfetch’d (0865)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Runerigus (0867)
+  Sprite: Top_Kec
+  Portrait: baronessfaron, Soulja
+Milcery (0868)
+  Sprite: Riodise
+  Portrait: EzerArt, mixy:3, Emmuffin
+Alcremie (0869)
+  Sprite: Emmuffin
+  Portrait: Emmuffin
+Alcremie-Gmax (0869/0063)
+  Sprite: Emmuffin
+  Portrait: Emmuffin
+Pincurchin (0871)
+  Sprite: Michael12, Shadowcrafts
+  Portrait: Emmuffin
+Snom (0872)
+  Sprite: JFain, ◥θ┴θ◤
+  Portrait: JFain, Jelly, ◥θ┴θ◤
+Frosmoth (0873)
+  Sprite: Jhony-Rex, Caitemis, Emmuffin
+  Portrait: Emboarger, Emmuffin
+Stonjourner (0874)
+  Sprite: baronessfaron, Emmuffin
+  Portrait: Emmuffin
+Eiscue (0875)
+  Sprite: baronessfaron
+  Portrait: Emboarger, baronessfaron
+Eiscue-Noice (0875/0001)
+  Sprite: baronessfaron
+  Portrait: Emboarger, baronessfaron
+Indeedee (0876)
+  Sprite: JFain
+  Portrait: Emmuffin
+Morpeko (0877)
+  Sprite: Emmuffin, Uni
+  Portrait: Emmuffin
+Morpeko-Hangry (0877/0001)
+  Sprite: Emmuffin, Uni
+  Portrait: Emmuffin
+Copperajah (0879)
+  Sprite: nataniel-sama, Emmuffin
+  Portrait: EzerArt, Emboarger
+Dracozolt (0880)
+  Sprite: Soulja
+  Portrait: Emmuffin
+Arctozolt (0881)
+  Sprite: Soulja
+  Portrait: <@!479369543958003731>, Soulja
+Dracovish (0882)
+  Sprite: baronessfaron, JFain
+  Portrait: 0palite, Emmuffin
+Arctovish (0883)
+  Sprite: Soulja
+  Portrait: Soulja
+Duraludon (0884)
+  Sprite: Soulja
+  Portrait: EzerArt, Emboarger, Soulja
+Dreepy (0885)
+  Sprite: Jhony-Rex, Caitemis
+  Portrait: Emboarger, G〜, Deeshura, NOLASMOR, Top_Kec
+Drakloak (0886)
+  Sprite: Jhony-Rex, Caitemis
+  Portrait: Emmuffin
+Dragapult (0887)
+  Sprite: Emmuffin
+  Portrait: EzerArt, Emmuffin
+Zacian (0888)
+  Sprite: baronessfaron
+  Portrait: Emmuffin, Soulja
+Zacian-Crowned (0888/0001)
+  Sprite: baronessfaron
+  Portrait: Emmuffin, Soulja
+Zamazenta (0889)
+  Sprite: FerMrack, DeltaL
+  Portrait: G〜
+Zamazenta-Crowned (0889/0001)
+  Sprite: FerMrack, DeltaL
+  Portrait: G〜
+Eternatus (0890)
+  Sprite: Soulja
+  Portrait: Soulja
+Eternatus-Eternamax (0890/0001)
+  Sprite: Soulja
+  Portrait: Soulja
+Kubfu (0891)
+  Sprite: Top_Kec
+  Portrait: JustAGunk
+Urshifu (0892)
+  Sprite: baronessfaron
+  Portrait: EzerArt, Emmuffin
+Urshifu-Rapid-Strike (0892/0001)
+  Sprite: baronessfaron
+  Portrait: EzerArt, Emmuffin
+Regieleki (0894)
+  Sprite: JFain, baronessfaron
+  Portrait: EzerArt, CamusZekeSirius
+Regidrago (0895)
+  Sprite: JFain, baronessfaron
+  Portrait: EzerArt, CamusZekeSirius
+Glastrier (0896)
+  Sprite: JFain
+  Portrait: baronessfaron
+Spectrier (0897)
+  Sprite: baronessfaron
+  Portrait: Emmuffin, baronessfaron
+Calyrex (0898)
+  Sprite: FerMrack, DeltaL
+  Portrait: EzerArt, ◥θ┴θ◤, G〜
+Wyrdeer (0899)
+  Sprite: VOID
+  Portrait: G〜
+Kleavor (0900)
+  Sprite: JFain, Soulja
+  Portrait: Noo, Soulja
+Ursaluna (0901)
+  Sprite: Emmuffin, baronessfaron
+  Portrait: Emboarger, G〜
+Ursaluna-Bloodmoon (0901/0001)
+  Sprite: Emmuffin, baronessfaron
+  Portrait: Emboarger, G〜
+Basculegion (0902)
+  Sprite: Soulja
+  Portrait: G〜
+Sneasler (0903)
+  Sprite: Soulja
+  Portrait: Emmuffin, baronessfaron
+Overqwil (0904)
+  Sprite: JFain
+  Portrait: Novie, G〜
+Enamorus (0905)
+  Sprite: baronessfaron
+  Portrait: JFain, Caitemis, baronessfaron
+Enamorus-Therian (0905/0001)
+  Sprite: baronessfaron
+  Portrait: JFain, Caitemis, baronessfaron
+Sprigatito (0906)
+  Sprite: Emmuffin, baronessfaron
+  Portrait: Emmuffin, ◥θ┴θ◤, Ichor
+Floragato (0907)
+  Sprite: ◥θ┴θ◤, Soulja
+  Portrait: Emmuffin, JustAGunk, G〜
+Meowscarada (0908)
+  Sprite: LazerBlitz
+  Portrait: baronessfaron, distress
+Fuecoco (0909)
+  Sprite: JFain, G〜, Caitemis
+  Portrait: Emboarger, Emmuffin, G〜
+Crocalor (0910)
+  Sprite: Soulja, pi3.14
+  Portrait: ◥θ┴θ◤, JustAGunk
+Skeledirge (0911)
+  Sprite: Soulja, pi3.14
+  Portrait: Noivern, ◥θ┴θ◤
+Quaxly (0912)
+  Sprite: JFain, NickOnimura
+  Portrait: Top_Kec, Emmuffin, Caitemis
+Quaxwell (0913)
+  Sprite: Emmuffin
+  Portrait: ◥θ┴θ◤, JustAGunk
+Quaquaval (0914)
+  Sprite: Top_Kec
+  Portrait: ◥θ┴θ◤, Top_Kec
+Lechonk (0915)
+  Sprite: Emboarger
+  Portrait: Emmuffin, NikolaP
+Oinkologne (0916)
+  Sprite: DavKriz
+  Portrait: Emmuffin
+Tarountula (0917)
+  Sprite: G〜
+  Portrait: Emmuffin
+Spidops (0918)
+  Sprite: baronessfaron
+  Portrait: G〜
+Nymble (0919)
+  Sprite: JFain
+  Portrait: baronessfaron, Axcel
+Lokix (0920)
+  Sprite: Soulja
+  Portrait: G〜
+Pawmi (0921)
+  Sprite: ShyStarryRain, JFain
+  Portrait: Emmuffin, G〜
+Pawmo (0922)
+  Sprite: ShyStarryRain
+  Portrait: G〜, ◥θ┴θ◤
+Pawmot (0923)
+  Sprite: baronessfaron
+  Portrait: Emmuffin
+Tandemaus (0924)
+  Sprite: baronessfaron
+  Portrait: G〜
+Maushold (0925)
+  Sprite: baronessfaron
+  Portrait: G〜
+Fidough (0926)
+  Sprite: Emmuffin
+  Portrait: Emmuffin, Axcel
+Dachsbun (0927)
+  Sprite: baronessfaron
+  Portrait: Emmuffin
+Smoliv (0928)
+  Sprite: Emmuffin
+  Portrait: Emmuffin, ◥θ┴θ◤, Ajifer
+Dolliv (0929)
+  Sprite: G〜
+  Portrait: Emmuffin
+Arboliva (0930)
+  Sprite: JFain, pi3.14
+  Portrait: Emmuffin, G〜, jelEmerald
+Nacli (0932)
+  Sprite: DavKriz, baronessfaron
+  Portrait: Emmuffin
+Naclstack (0933)
+  Sprite: Soulja
+  Portrait: G〜
+Garganacl (0934)
+  Sprite: baronessfaron
+  Portrait: G〜
+Charcadet (0935)
+  Sprite: Emmuffin
+  Portrait: Emmuffin
+Armarouge (0936)
+  Sprite: Soulja
+  Portrait: G〜
+Ceruledge (0937)
+  Sprite: baronessfaron
+  Portrait: Top_Kec, baronessfaron
+Tadbulb (0938)
+  Sprite: Inv3rse, Soulja
+  Portrait: ◥θ┴θ◤
+Bellibolt (0939)
+  Sprite: G〜
+  Portrait: G〜
+Wattrel (0940)
+  Sprite: Soulja, DavKriz
+  Portrait: Aviivix, JustAGunk
+Kilowattrel (0941)
+  Sprite: Soulja, DavKriz
+  Portrait: Aviivix, G〜
+Grafaiai (0945)
+  Sprite: G〜
+  Portrait: Emmuffin
+Bramblin (0946)
+  Sprite: Johanne2
+  Portrait: Emmuffin
+Toedscool (0948)
+  Sprite: pi3.14, Gelius
+  Portrait: Okami
+Capsakid (0951)
+  Sprite: pi3.14, Soulja
+  Portrait: G〜
+Scovillain (0952)
+  Sprite: pi3.14, Soulja, baronessfaron
+  Portrait: G〜
+Rellor (0953)
+  Sprite: Johanne2
+  Portrait: Noivern
+Flittle (0955)
+  Sprite: Emmuffin
+  Portrait: Emmuffin
+Tinkatink (0957)
+  Sprite: JFain
+  Portrait: Emmuffin
+Tinkatuff (0958)
+  Sprite: JFain
+  Portrait: Emmuffin, baronessfaron
+Tinkaton (0959)
+  Sprite: Emmuffin
+  Portrait: Emmuffin
+Wiglett (0960)
+  Sprite: Limomon
+  Portrait: Emmuffin
+Wugtrio (0961)
+  Sprite: baronessfaron
+  Portrait: Emmuffin
+Finizen (0963)
+  Sprite: baronessfaron
+  Portrait: Emmuffin, ◥θ┴θ◤
+Palafin (0964)
+  Sprite: baronessfaron
+  Portrait: Emmuffin, ◥θ┴θ◤
+Palafin-Hero (0964/0001)
+  Sprite: baronessfaron
+  Portrait: Emmuffin, ◥θ┴θ◤
+Varoom (0965)
+  Sprite: Soulja
+  Portrait: G〜
+Revavroom (0966)
+  Sprite: Soulja
+  Portrait: G〜, Soulja
+Cyclizar (0967)
+  Sprite: baronessfaron
+  Portrait: Emmuffin, G〜
+Orthworm (0968)
+  Sprite: Soulja, DavKriz, baronessfaron
+  Portrait: TawnySoup, Soulja
+Glimmet (0969)
+  Sprite: G〜
+  Portrait: G〜, Deeshura
+Glimmora (0970)
+  Sprite: G〜
+  Portrait: G〜
+Greavard (0971)
+  Sprite: pi3.14, baronessfaron
+  Portrait: Emmuffin, <@!727245570191786085>
+Houndstone (0972)
+  Sprite: baronessfaron
+  Portrait: Emmuffin
+Cetoddle (0974)
+  Sprite: pi3.14, DeltaL
+  Portrait: Emboarger, Emmuffin
+Cetitan (0975)
+  Sprite: pi3.14, DeltaL, Soulja
+  Portrait: Emmuffin
+Veluza (0976)
+  Sprite: FlowerSnek
+  Portrait: G〜
+Dondozo (0977)
+  Sprite: Soulja
+  Portrait: baronessfaron
+Tatsugiri (0978)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Tatsugiri-Curly-Mega (0978/0003)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Tatsugiri-Droopy (0978/0002)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Tatsugiri-Stretchy (0978/0001)
+  Sprite: Emmuffin
+  Portrait: Emboarger, Emmuffin
+Annihilape (0979)
+  Sprite: Top_Kec
+  Portrait: baronessfaron, <ElGian>
+Clodsire (0980)
+  Sprite: Katach314
+  Portrait: Emmuffin
+Farigiraf (0981)
+  Sprite: Top_Kec
+  Portrait: Emmuffin, baronessfaron
+Dudunsparce (0982)
+  Sprite: pi3.14, baronessfaron
+  Portrait: Emmuffin
+Kingambit (0983)
+  Sprite: Top_Kec
+  Portrait: baronessfaron, G〜
+Great Tusk (0984)
+  Sprite: G〜, Soulja
+  Portrait: TawnySoup
+Scream Tail (0985)
+  Sprite: baronessfaron
+  Portrait: G〜
+Flutter Mane (0987)
+  Sprite: baronessfaron
+  Portrait: baronessfaron
+Slither Wing (0988)
+  Sprite: Soulja, baronessfaron
+  Portrait: baronessfaron
+Sandy Shocks (0989)
+  Sprite: Soulja, G〜
+  Portrait: Emmuffin
+Iron Treads (0990)
+  Sprite: G〜
+  Portrait: TawnySoup, Cocosquid.
+Iron Bundle (0991)
+  Sprite: JFain
+  Portrait: baronessfaron, ShyStarryRain, G〜
+Iron Hands (0992)
+  Sprite: pi3.14, Soulja
+  Portrait: G〜
+Iron Moth (0994)
+  Sprite: pi3.14, Soulja
+  Portrait: baronessfaron, G〜
+Iron Thorns (0995)
+  Sprite: Soulja
+  Portrait: G〜
+Frigibax (0996)
+  Sprite: Soulja, pi3.14, Inv3rse
+  Portrait: G〜
+Arctibax (0997)
+  Sprite: Soulja, pi3.14
+  Portrait: ◥θ┴θ◤
+Baxcalibur (0998)
+  Sprite: Soulja, pi3.14
+  Portrait: G〜
+Gimmighoul-Roaming (0999/0001)
+  Sprite: unknown
+  Portrait: Emmuffin
+Gholdengo (1000)
+  Sprite: baronessfaron, G〜
+  Portrait: G〜, Emmuffin
+Ting-Lu (1003)
+  Sprite: G〜
+  Portrait: Emmuffin
+Chi-Yu (1004)
+  Sprite: pi3.14, DeltaL
+  Portrait: Emmuffin
+Roaring Moon (1005)
+  Sprite: FerMrack, Soulja, pi3.14
+  Portrait: G〜, distress
+Iron Valiant (1006)
+  Sprite: Emmuffin
+  Portrait: baronessfaron, Emmuffin
+Koraidon (1007)
+  Sprite: baronessfaron
+  Portrait: Top_Kec, Emmuffin
+Walking Wake (1009)
+  Sprite: baronessfaron, G〜, Soulja
+  Portrait: Emmuffin, G〜, baronessfaron
+Iron Leaves (1010)
+  Sprite: pi3.14, Emmuffin
+  Portrait: Emmuffin
+Dipplin (1011)
+  Sprite: Soulja
+  Portrait: Emmuffin
+Poltchageist (1012)
+  Sprite: Shadowcrafts, Emmuffin
+  Portrait: Emmuffin
+Sinistcha (1013)
+  Sprite: Shadowcrafts, Emmuffin
+  Portrait: Emmuffin
+Munkidori (1015)
+  Sprite: JFain
+  Portrait: Emmuffin, Rustnuttie
+Fezandipiti (1016)
+  Sprite: Emmuffin
+  Portrait: Emmuffin
+Ogerpon (1017)
+  Sprite: baronessfaron
+  Portrait: ◥θ┴θ◤, baronessfaron
+Ogerpon-Cornerstone (1017/0003)
+  Sprite: baronessfaron
+  Portrait: ◥θ┴θ◤, baronessfaron
+Ogerpon-Hearthflame (1017/0002)
+  Sprite: baronessfaron
+  Portrait: ◥θ┴θ◤, baronessfaron
+Ogerpon-Wellspring (1017/0001)
+  Sprite: baronessfaron
+  Portrait: ◥θ┴θ◤, baronessfaron
+Archaludon (1018)
+  Sprite: Soulja
+  Portrait: Emmuffin
+Hydrapple (1019)
+  Sprite: Soulja, Emmuffin
+  Portrait: Emmuffin, Soulja, GenarftheUnfunny
+Gouging Fire (1020)
+  Sprite: G〜
+  Portrait: G〜
+Raging Bolt (1021)
+  Sprite: Michael12, pi3.14, Caitemis
+  Portrait: Emmuffin
+Terapagos (1024)
+  Sprite: G〜
+  Portrait: Emmuffin, Cloudy
+Terapagos-Terastal (1024/0001)
+  Sprite: G〜
+  Portrait: Emmuffin, Cloudy
+Pecharunt (1025)
+  Sprite: G〜
+  Portrait: Emmuffin

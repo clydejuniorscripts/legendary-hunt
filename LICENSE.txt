@@ -1,0 +1,21 @@
+Made by Clyde Junior (@clydejuniorscripts)
+https://clydejuniorscripts.itch.io
+
+What you can do with these files
+--------------------------------
+You're free to download, study, change and build on this code for your own personal,
+non-commercial fan projects. That's what it's here for.
+
+Just:
+  - Credit "Clyde Junior (@clydejuniorscripts)" in anything you make from it.
+  - Don't sell it, or anything made from it, and don't put it behind a paywall.
+  - Keep the fan artists' credits in CREDITS.md. Their sprites, tiles and sounds have
+    their own rules (most are non-commercial and ask for credit). Read them before you share.
+
+Pokemon is not mine
+-------------------
+This is an unofficial fan project. It is not affiliated with, endorsed or sponsored by
+Nintendo, Game Freak, Creatures Inc. or The Pokemon Company. Pokemon and all related names,
+characters and artwork are trademarks and (c) of their respective owners.
+
+The files are provided as-is, with no warranty.
