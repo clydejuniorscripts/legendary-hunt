@@ -2,6 +2,8 @@
 
 Made by **Clyde Junior** (@clydejuniorscripts). Play it free: https://clydejuniorscripts.itch.io/legendary-hunt
 
+Follow me on X: [@clydejuniordev](https://x.com/clydejuniordev)
+
 Four trainers. One Legendary. You're the Catcher with Pikachu, alongside three AI teammates: a Houndoom tracker, a Snorlax tank and a Gengar that hits it with status moves. Track it, wear it down to 25%, then catch it before it escapes. Hunts: Lugia in a misty forest, Suicune at the Lake of Rage and Ho-Oh at the Burned Tower.
 
 ## Watch the trailer
